@@ -1,0 +1,610 @@
+//
+//  SpellCatalogLowCircles.swift
+//  LoomTable
+//
+//  【职责说明】：收录「织局 LoomTable」0 环（戏法）至 3 环的 100% 原创法术条目，覆盖八大学派与常用职业。
+//  【设计模式】：静态目录注册表。
+//  【设计原则】：遵循单一职责原则 (SRP) 与版权原创红线。
+//
+
+import Foundation
+
+/// 【职责说明】：0~3 环低阶与基础原创法术库。
+/// 【设计模式】：静态目录。
+/// 【设计原则】：遵循单一职责原则 (SRP)。
+public enum SpellCatalogLowCircles {
+
+    public static let spells: [SpellBlueprint] = [
+        // MARK: - 0 环戏法（14 个）
+        SpellBlueprint(
+            id: "sp.c0.starlight_spark",
+            name: "星辉弧光",
+            circle: 0,
+            school: .evocation,
+            rangeText: "120 尺",
+            baseDiceExpression: "1d10",
+            effectTag: "光耀远程",
+            summary: "从指尖射出一束凝练的冷白星焰进行远程法术攻击，命中目标造成 1d10 点光耀伤害，并照亮目标周围 5 尺至你的下回合。",
+            upcastRuleText: "角色 5/11/17 级时伤害依次增至 2d10 / 3d10 / 4d10。",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.constellation_lamp",
+            name: "微缩星灯",
+            circle: 0,
+            school: .astromancy,
+            rangeText: "触及",
+            durationText: "1 小时",
+            effectTag: "恒久照明",
+            summary: "在一枚硬币或黄铜器物上点亮如星辰般的稳定冷光，照亮半径 20 尺明亮及额外 20 尺微光，可随时以手势熄灭。",
+            archetypeIds: ["tpl.star_scholar", "tpl.dawn_cleric", "tpl.chord_cantor", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.abyssal_lance",
+            name: "沉渊蚀矢",
+            circle: 0,
+            school: .conjuration,
+            rangeText: "120 尺",
+            baseDiceExpression: "1d10",
+            effectTag: "力场远程",
+            summary: "凝聚深渊虚空之力掷出幽蓝飞矢，命中造成 1d10 力场伤害。",
+            upcastRuleText: "随等级提升依次射出 2/3/4 发独立飞矢，可指定同一或不同目标。",
+            archetypeIds: ["tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.dawn_chime",
+            name: "晨钟圣音",
+            circle: 0,
+            school: .evocation,
+            rangeText: "60 尺",
+            baseDiceExpression: "1d8",
+            effectTag: "光耀豁免",
+            summary: "目标周围响起清越钟鸣，敏捷豁免失败则受到 1d8 光耀伤害，无视半身与四分之三掩护。",
+            upcastRuleText: "5/11/17 级伤害增至 2d8 / 3d8 / 4d8。",
+            archetypeIds: ["tpl.dawn_cleric"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.mocking_chord",
+            name: "扰心弦音",
+            circle: 0,
+            school: .enchantment,
+            rangeText: "60 尺",
+            componentsText: "言语",
+            baseDiceExpression: "1d4",
+            effectTag: "心灵干扰",
+            summary: "拨响刺耳讽刺的和弦直击目标心智，感知豁免失败承受 1d4 心灵伤害并在下一次攻击检定处于劣势。",
+            upcastRuleText: "5/11/17 级伤害增至 2d4 / 3d4 / 4d4。",
+            archetypeIds: ["tpl.chord_cantor", "tpl.narrative_envoy"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.brass_mending",
+            name: "巧匠瞬修",
+            circle: 0,
+            school: .transmutation,
+            castingTime: "1 分钟",
+            rangeText: "触及",
+            effectTag: "器物复原",
+            summary: "修复一处不超过 1 尺的撕裂、折断齿轮、裂纹瓷瓶或断弦，对失去魔力的物品无效。",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan", "tpl.alchemical_savant", "tpl.dawn_cleric"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.ether_hand",
+            name: "星丝灵手",
+            circle: 0,
+            school: .conjuration,
+            rangeText: "30 尺",
+            durationText: "1 分钟",
+            effectTag: "隔空操物",
+            summary: "在 30 尺内召唤一只半透明星光灵手，可开启未上锁的门扉、拾取 10 磅内物件或倾倒瓶罐。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.abyss_pactmaker", "tpl.mist_courier"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.ward_guidance",
+            name: "先祖星佑",
+            circle: 0,
+            school: .astromancy,
+            rangeText: "触及",
+            durationText: "专注，至多 1 分钟",
+            requiresConcentration: true,
+            baseDiceExpression: "1d4",
+            effectTag: "属性加值",
+            summary: "轻触一名自愿生物，其在持续时间内可为一次属性检定额外加上 1d4 加值。",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.wilds_warden", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.frost_mist_breath",
+            name: "冷雾凝霜",
+            circle: 0,
+            school: .evocation,
+            rangeText: "60 尺",
+            baseDiceExpression: "1d8",
+            effectTag: "冷冻减速",
+            summary: "对目标喷射凛冽寒气，命中造成 1d8 冷冻伤害并令其移动速度降低 10 尺至下回合。",
+            upcastRuleText: "5/11/17 级伤害增至 2d8 / 3d8 / 4d8。",
+            archetypeIds: ["tpl.star_scholar", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.mirage_whisper",
+            name: "幻影微声",
+            circle: 0,
+            school: .illusion,
+            rangeText: "30 尺",
+            componentsText: "姿势、羊毛",
+            durationText: "1 分钟",
+            effectTag: "幻声幻象",
+            summary: "在范围内制造一段微弱声响或不超过 5 尺立方的静止小幻象，用于引开守卫视线。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.tethered_spark",
+            name: "电弧跳丝",
+            circle: 0,
+            school: .evocation,
+            rangeText: "触及",
+            baseDiceExpression: "1d8",
+            effectTag: "闪电近战",
+            summary: "指掌释放高频火花触击目标，对身着金属护甲者享有攻击优势，命中造成 1d8 闪电伤害并剥夺其反应。",
+            archetypeIds: ["tpl.clockwork_artisan", "tpl.alchemical_savant", "tpl.star_scholar"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.iron_ward_stance",
+            name: "铁幕护身诀",
+            circle: 0,
+            school: .abjuration,
+            rangeText: "自身",
+            durationText: "1 轮",
+            effectTag: "物理抗性",
+            summary: "勾勒一道短暂的黄铜护盾铭文，在下回合开始前获得对非魔法钝击、穿刺与挥砍伤害的抗性。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.grave_chill_toll",
+            name: "冥钟余响",
+            circle: 0,
+            school: .spiritcraft,
+            rangeText: "60 尺",
+            baseDiceExpression: "1d8",
+            effectTag: "暗蚀豁免",
+            summary: "目标听见丧钟虚响，感知豁免失败受到 1d8 暗蚀伤害；若其已受伤则伤害骰升为 d12。",
+            upcastRuleText: "5/11/17 级伤害骰数增为 2/3/4 颗。",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c0.acid_droplet",
+            name: "炼金酸液弹",
+            circle: 0,
+            school: .conjuration,
+            rangeText: "60 尺",
+            baseDiceExpression: "1d6",
+            effectTag: "强酸溅射",
+            summary: "向 1~2 名相邻 5 尺内的敌人泼洒浓缩腐蚀液，敏捷豁免失败受到 1d6 强酸伤害。",
+            archetypeIds: ["tpl.alchemical_savant", "tpl.star_scholar"]
+        ),
+
+        // MARK: - 1 环法术（14 个）
+        SpellBlueprint(
+            id: "sp.c1.astral_missiles",
+            name: "连珠星矢",
+            circle: 1,
+            school: .evocation,
+            rangeText: "120 尺",
+            baseDiceExpression: "3d4",
+            effectTag: "必中力场",
+            summary: "发射三枚光耀星矢自动追踪视野内目标，每枚造成 1d4+1 点力场伤害，可分摊或齐射。",
+            upcastRuleText: "使用 2 环或更高法术位施放时，每高一环额外发射 1 枚星矢。",
+            upcastDicePerCircle: "1d4",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.astrolabe_shield",
+            name: "星盘护幕",
+            circle: 1,
+            school: .abjuration,
+            castingTime: "1 反应",
+            rangeText: "自身",
+            durationText: "1 轮",
+            effectTag: "AC +5 防护",
+            summary: "当被攻击命中或遭遇必中飞弹时以反应张开旋转星环，直至下回合开始前 AC 临时提升 5 点并免疫连珠星矢。",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.tide_healing_dew",
+            name: "潮汐愈合露",
+            circle: 1,
+            school: .evocation,
+            castingTime: "1 附赠动作",
+            rangeText: "60 尺",
+            componentsText: "言语",
+            baseDiceExpression: "1d4",
+            effectTag: "远程急救",
+            summary: "召唤一缕清冽海风轻抚伤者，为视野内一名生物恢复 1d4 + 施法属性调整值点生命。",
+            upcastRuleText: "每高一环额外恢复 1d4 点生命值。",
+            upcastDicePerCircle: "1d4",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.chord_cantor", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.sanctum_cure",
+            name: "圣手抚伤",
+            circle: 1,
+            school: .evocation,
+            rangeText: "触及",
+            baseDiceExpression: "1d8",
+            effectTag: "近距治疗",
+            summary: "将温热光辉注入手心触碰受创者，恢复 1d8 + 施法属性调整值点生命值。",
+            upcastRuleText: "每高一环额外恢复 1d8 点生命值。",
+            upcastDicePerCircle: "1d8",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.bell_paladin", "tpl.wilds_warden", "tpl.chord_cantor", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.guiding_constellation",
+            name: "导引星炬",
+            circle: 1,
+            school: .evocation,
+            rangeText: "120 尺",
+            baseDiceExpression: "4d6",
+            effectTag: "光耀+优势",
+            summary: "凝聚耀眼星光射向敌人，远程法术攻击命中造成 4d6 光耀伤害，并使下一位友军的攻击获得优势。",
+            upcastRuleText: "每高一环额外造成 1d6 光耀伤害。",
+            upcastDicePerCircle: "1d6",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.star_scholar"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.blessing_banner",
+            name: "晨钟祝祷",
+            circle: 1,
+            school: .enchantment,
+            rangeText: "30 尺",
+            durationText: "专注，至多 1 分钟",
+            requiresConcentration: true,
+            baseDiceExpression: "1d4",
+            effectTag: "团队增益",
+            summary: "祝圣至多三名友军，使他们在持续期间进行的攻击检定与豁免检定均可额外加投 1d4。",
+            upcastRuleText: "每高一环可额外指定 1 名友军。",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.bell_paladin"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.hunter_star_mark",
+            name: "猎星追踪印",
+            circle: 1,
+            school: .astromancy,
+            castingTime: "1 附赠动作",
+            rangeText: "90 尺",
+            durationText: "专注，至多 1 小时",
+            requiresConcentration: true,
+            baseDiceExpression: "1d6",
+            effectTag: "追猎增伤",
+            summary: "在目标身周烙下隐形星标，你对其武器攻击额外造成 1d6 伤害，并在察觉与生存追踪检定获得优势。",
+            upcastRuleText: "使用 3/4 环延长至 8 小时；5 环以上延长至 24 小时。",
+            archetypeIds: ["tpl.wilds_warden"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.abyssal_hex",
+            name: "渊海厄运咒",
+            circle: 1,
+            school: .enchantment,
+            castingTime: "1 附赠动作",
+            rangeText: "90 尺",
+            durationText: "专注，至多 1 分钟",
+            requiresConcentration: true,
+            baseDiceExpression: "1d6",
+            effectTag: "诅咒增伤",
+            summary: "将一缕冷冽渊印附着于敌人身上，你的每次命中额外造成 1d6 暗蚀伤害，且目标选定的一项属性检定承受劣势。",
+            archetypeIds: ["tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.tidal_armor",
+            name: "潮衣护体",
+            circle: 1,
+            school: .abjuration,
+            rangeText: "自身",
+            durationText: "1 小时",
+            baseDiceExpression: "1d4+4",
+            effectTag: "临时护盾+反伤",
+            summary: "赋予自身 5 点临时生命值；当临时生命存在期间遭近战命中，攻击者承受 5 点冷冻反震伤害。",
+            upcastRuleText: "每高一环临时生命与反震冷冻伤害同时增加 5 点。",
+            archetypeIds: ["tpl.abyss_pactmaker", "tpl.star_scholar"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.thunder_bell_wave",
+            name: "震钟气浪",
+            circle: 1,
+            school: .evocation,
+            rangeText: "自身（15 尺立方）",
+            baseDiceExpression: "2d8",
+            effectTag: "雷鸣震退",
+            summary: "引爆一圈闷雷冲击波，体质豁免失败受到 2d8 雷鸣伤害并被推离 10 尺，成功则减半。",
+            upcastRuleText: "每高一环额外造成 1d8 雷鸣伤害。",
+            upcastDicePerCircle: "1d8",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.comprehend_glyphs",
+            name: "万象通译",
+            circle: 1,
+            school: .astromancy,
+            rangeText: "自身",
+            durationText: "1 小时",
+            isRitual: true,
+            effectTag: "语言破译",
+            summary: "在持续期间理解听到的任何口语，并能触碰阅读除高深密文外的各类古籍文字。支持仪式施法。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.abyss_pactmaker", "tpl.archivist_sleuth"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.detect_leyline",
+            name: "灵脉感知",
+            circle: 1,
+            school: .astromancy,
+            rangeText: "自身",
+            durationText: "专注，至多 10 分钟",
+            isRitual: true,
+            requiresConcentration: true,
+            effectTag: "侦测魔法",
+            summary: "感知 30 尺内任何魔法波动与附魔物品，并分辨其所属学派光晕。支持仪式施法。",
+            archetypeIds: ["tpl.star_scholar", "tpl.dawn_cleric", "tpl.bell_paladin", "tpl.alchemical_savant", "tpl.chord_cantor"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.fog_veil",
+            name: "海雾迷障",
+            circle: 1,
+            school: .conjuration,
+            rangeText: "120 尺",
+            durationText: "专注，至多 1 小时",
+            requiresConcentration: true,
+            effectTag: "重度遮蔽",
+            summary: "在指定点唤起半径 20 尺浓密海雾遮蔽视线，适合掩护撤退或阻断远程射手视角。",
+            upcastRuleText: "每高一环雾区半径增加 20 尺。",
+            archetypeIds: ["tpl.wilds_warden", "tpl.star_scholar", "tpl.mist_courier"]
+        ),
+        SpellBlueprint(
+            id: "sp.c1.feather_anchor",
+            name: "星羽缓降",
+            circle: 1,
+            school: .transmutation,
+            castingTime: "1 反应",
+            rangeText: "60 尺",
+            durationText: "1 分钟",
+            effectTag: "防坠落救生",
+            summary: "至多五名坠落中的生物下降速率骤降至每轮 60 尺并安全着陆，不承受坠落伤害。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.alchemical_savant"]
+        ),
+
+        // MARK: - 2 环法术（10 个）
+        SpellBlueprint(
+            id: "sp.c2.star_step_blink",
+            name: "星跃折步",
+            circle: 2,
+            school: .conjuration,
+            castingTime: "1 附赠动作",
+            rangeText: "自身",
+            componentsText: "言语",
+            effectTag: "30尺瞬移",
+            summary: "化作一簇微光星尘，瞬间传送至 30 尺内可见的未占据位置，脱离擒抱与包围。",
+            archetypeIds: ["tpl.star_scholar", "tpl.abyss_pactmaker", "tpl.mist_courier"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.mirror_prism_clones",
+            name: "棱镜幻身",
+            circle: 2,
+            school: .illusion,
+            rangeText: "自身",
+            durationText: "1 分钟",
+            effectTag: "三道替身",
+            summary: "在你身畔折射出三道逼真的星影分身，敌人攻击你有高概率误击并击碎分身而非本体。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.lunar_hold",
+            name: "月锁定身",
+            circle: 2,
+            school: .enchantment,
+            rangeText: "60 尺",
+            durationText: "专注，至多 1 分钟",
+            requiresConcentration: true,
+            effectTag: "麻痹定身",
+            summary: "以银色星链束缚一名人形目标，感知豁免失败即陷入麻痹状态，每回合结束可再次豁免。",
+            upcastRuleText: "每高一环可额外锁定 1 名距离不超过 30 尺的目标。",
+            archetypeIds: ["tpl.star_scholar", "tpl.dawn_cleric", "tpl.chord_cantor", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.lesser_dawn_cleanse",
+            name: "清心净厄",
+            circle: 2,
+            school: .abjuration,
+            rangeText: "触及",
+            effectTag: "解除负面状态",
+            summary: "触碰一名生物，立即终结影响其身的一种疾病或目盲、耳聋、麻痹、中毒状态。",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.bell_paladin", "tpl.chord_cantor", "tpl.alchemical_savant", "tpl.wilds_warden"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.scorching_beacon",
+            name: "三连炙光柱",
+            circle: 2,
+            school: .evocation,
+            rangeText: "120 尺",
+            baseDiceExpression: "6d6",
+            effectTag: "多重火焰",
+            summary: "发射三束灼热灯塔光束，每束分别进行远程法术攻击并造成 2d6 火焰伤害。",
+            upcastRuleText: "每高一环额外发射 1 束 2d6 光束。",
+            upcastDicePerCircle: "2d6",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.shadow_pass_veil",
+            name: "无迹暗行",
+            circle: 2,
+            school: .abjuration,
+            rangeText: "自身",
+            durationText: "专注，至多 1 小时",
+            requiresConcentration: true,
+            effectTag: "全队潜行 +10",
+            summary: "从你身上散发出遮蔽足迹与声息的薄纱，30 尺内自愿同伴潜行检定获得 +10 加值且不留踪迹。",
+            archetypeIds: ["tpl.wilds_warden", "tpl.mist_courier"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.shatter_bell_pulse",
+            name: "碎音震荡波",
+            circle: 2,
+            school: .evocation,
+            rangeText: "60 尺",
+            baseDiceExpression: "3d8",
+            effectTag: "范围雷鸣",
+            summary: "在 10 尺半径内爆发出足以震裂玻璃与岩石的声浪，体质豁免失败受 3d8 雷鸣伤害，无机物构装体豁免劣势。",
+            upcastRuleText: "每高一环伤害增加 1d8。",
+            upcastDicePerCircle: "1d8",
+            archetypeIds: ["tpl.chord_cantor", "tpl.star_scholar", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.invisibility_cloak",
+            name: "星幕隐形",
+            circle: 2,
+            school: .illusion,
+            rangeText: "触及",
+            durationText: "专注，至多 1 小时",
+            requiresConcentration: true,
+            effectTag: "隐形潜入",
+            summary: "触碰的目标及其随身装备完全融入环境光线直至攻击或施法，适合潜行侦察。",
+            upcastRuleText: "每高一环可额外隐形 1 名目标。",
+            archetypeIds: ["tpl.star_scholar", "tpl.chord_cantor", "tpl.abyss_pactmaker", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.aid_vital_bell",
+            name: "守望增韧祈祷",
+            circle: 2,
+            school: .abjuration,
+            rangeText: "30 尺",
+            durationText: "8 小时",
+            baseDiceExpression: "5",
+            effectTag: "上限 +5 HP",
+            summary: "至多三名友军的最大生命值与当前生命值同时提高 5 点，持续一整昼夜。",
+            upcastRuleText: "每高一环生命上限额外提高 5 点。",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.bell_paladin"]
+        ),
+        SpellBlueprint(
+            id: "sp.c2.spider_grip_shoes",
+            name: "壁虎攀行术",
+            circle: 2,
+            school: .transmutation,
+            rangeText: "触及",
+            durationText: "专注，至多 1 小时",
+            requiresConcentration: true,
+            effectTag: "垂直攀爬",
+            summary: "赋予受术者沿垂直岩壁或倒悬天花板自由移动的攀爬速度，无需双手抓握。",
+            archetypeIds: ["tpl.star_scholar", "tpl.abyss_pactmaker", "tpl.alchemical_savant"]
+        ),
+
+        // MARK: - 3 环法术（9 个）
+        SpellBlueprint(
+            id: "sp.c3.counter_sigil",
+            name: "逆印解咒",
+            circle: 3,
+            school: .abjuration,
+            castingTime: "1 反应",
+            rangeText: "60 尺",
+            componentsText: "姿势",
+            effectTag: "法术反制",
+            summary: "当看见 60 尺内生物施法时切入反向星纹，3 环及以下法术直接失效；更高环法术需进行施法属性检定抗衡。",
+            upcastRuleText: "若施放环阶不低于目标法术，则自动成功反制无需检定。",
+            archetypeIds: ["tpl.star_scholar", "tpl.abyss_pactmaker", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.dispel_leyline",
+            name: "驱散星契",
+            circle: 3,
+            school: .abjuration,
+            rangeText: "120 尺",
+            effectTag: "破除魔法",
+            summary: "抹除目标、物体或区域内 3 环及以下的持续性魔法效应，高环效应需施法检定对抗。",
+            upcastRuleText: "使用更高法术位时，自动驱散不高于该环阶的所有法术。",
+            archetypeIds: ["tpl.star_scholar", "tpl.dawn_cleric", "tpl.bell_paladin", "tpl.chord_cantor", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.ember_nova",
+            name: "星焰爆裂球",
+            circle: 3,
+            school: .evocation,
+            rangeText: "150 尺",
+            baseDiceExpression: "8d6",
+            effectTag: "半径20尺范围爆发",
+            summary: "指尖飞出一颗炽烈星核在指定点轰然炸裂，半径 20 尺内生物敏捷豁免失败承受 8d6 火焰伤害，成功减半。",
+            upcastRuleText: "每高一环伤害增加 1d6。",
+            upcastDicePerCircle: "1d6",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.haste_clockwork",
+            name: "发条超频加速",
+            circle: 3,
+            school: .transmutation,
+            rangeText: "30 尺",
+            durationText: "专注，至多 1 分钟",
+            requiresConcentration: true,
+            effectTag: "双倍移速+额外动作",
+            summary: "令目标的感知时间加快，速度翻倍、AC +2、敏捷豁免优势，且每回合获得一次额外动作（限攻击一次/疾走/撤离）。",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.revive_spark",
+            name: "回魂星火",
+            circle: 3,
+            school: .spiritcraft,
+            rangeText: "触及",
+            componentsText: "言语、姿势、300金星砂",
+            effectTag: "紧急复苏",
+            summary: "触碰一分钟内刚倒下陨落的同伴，将其拉回生命线并恢复 1 点生命值，无法恢复衰老或残缺器官。",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.bell_paladin", "tpl.alchemical_savant"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.wind_flight",
+            name: "御风浮空术",
+            circle: 3,
+            school: .transmutation,
+            rangeText: "触及",
+            durationText: "专注，至多 10 分钟",
+            requiresConcentration: true,
+            effectTag: "60尺飞行",
+            summary: "赋予目标 60 尺飞行速度，法术结束时若仍在高空则会直接下坠。",
+            upcastRuleText: "每高一环可额外赋予 1 名目标飞行能力。",
+            archetypeIds: ["tpl.star_scholar", "tpl.abyss_pactmaker", "tpl.clockwork_artisan"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.tide_spirit_guardians",
+            name: "灯塔护灵环",
+            circle: 3,
+            school: .conjuration,
+            rangeText: "自身（15 尺半径）",
+            durationText: "专注，至多 10 分钟",
+            requiresConcentration: true,
+            baseDiceExpression: "3d8",
+            effectTag: "周身灵域",
+            summary: "召唤幽灵灯塔守卫环绕你 15 尺，敌对生物速度减半且进入或开始回合时须感知豁免否则受 3d8 光耀/暗蚀伤害。",
+            upcastRuleText: "每高一环伤害增加 1d8。",
+            upcastDicePerCircle: "1d8",
+            archetypeIds: ["tpl.dawn_cleric", "tpl.bell_paladin"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.hypnotic_aurora",
+            name: "极光迷魂阵",
+            circle: 3,
+            school: .illusion,
+            rangeText: "120 尺",
+            durationText: "专注，至多 1 分钟",
+            requiresConcentration: true,
+            effectTag: "群体魅惑瘫痪",
+            summary: "在 30 尺立方空域铺开流转极光，看见极光的敌对生物感知豁免失败即被魅惑失能。",
+            archetypeIds: ["tpl.chord_cantor", "tpl.star_scholar", "tpl.abyss_pactmaker"]
+        ),
+        SpellBlueprint(
+            id: "sp.c3.lightning_harpoon",
+            name: "雷霆贯弧炮",
+            circle: 3,
+            school: .evocation,
+            rangeText: "自身（100 尺直线）",
+            baseDiceExpression: "8d6",
+            effectTag: "百尺穿透闪电",
+            summary: "释放一条长 100 尺、宽 5 尺的耀眼电弧线，沿途目标敏捷豁免失败承受 8d6 闪电伤害。",
+            upcastRuleText: "每高一环额外造成 1d6 闪电伤害。",
+            upcastDicePerCircle: "1d6",
+            archetypeIds: ["tpl.star_scholar", "tpl.clockwork_artisan"]
+        )
+    ]
+}

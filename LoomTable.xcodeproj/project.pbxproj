@@ -1,0 +1,1935 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		001B152C132AF6756ACD4AB2 /* EquipmentGearAndRelicsCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303B84416B124F0B11F2DCD6 /* EquipmentGearAndRelicsCatalog.swift */; };
+		047F74449F10E6038264BF03 /* OnboardingFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 626B066CDEFA72B61111FD59 /* OnboardingFlowView.swift */; };
+		04DECD9CBA7C733545D06FC2 /* BattleParchmentThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FD34E9E9A4E8FA3008D79FD /* BattleParchmentThemeFactory.swift */; };
+		04F7636FBFEAD8AA962ADB66 /* WidgetMatrixEdgeCasesAndSerializationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A226E44EBA19E36C719D8CD /* WidgetMatrixEdgeCasesAndSerializationTests.swift */; };
+		053ACDBE08624FBB8B10917D /* ArcaneDataAndChromeComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB9CD16736C4173D2E9FA711 /* ArcaneDataAndChromeComponents.swift */; };
+		061414303813324E67FA75E2 /* CharacterEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85A4A8F8759E80133E1BD5DC /* CharacterEditorSheet.swift */; };
+		06168DF12CECBE7D1C578D9A /* AtlasGlobalSearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3DF90A6AC15CA1A35608F2F /* AtlasGlobalSearchViewModel.swift */; };
+		06FFCEE9150EB35F1ED039C2 /* WikiParchmentExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44F083FC0C53FE98C1C7993 /* WikiParchmentExportView.swift */; };
+		0946F19BC61C43C1DF9ECC6C /* CombatDisplayModesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88ED13317D49BFABFBB1D84D /* CombatDisplayModesView.swift */; };
+		0A6DBCD42FBBADB04F2F026C /* QuestLifecycleStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = F27CABDF6F32E7D04DCB62C4 /* QuestLifecycleStateMachine.swift */; };
+		0CA020888BF28CE9B5297B16 /* DiceWorkbenchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68EA7F7541D4BB3D077C38D7 /* DiceWorkbenchViewModel.swift */; };
+		0CDF88E1392EE96FA69C75A6 /* AtlasGlobalSearchEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C01CC0BE2FA4E99B0DA1D575 /* AtlasGlobalSearchEngine.swift */; };
+		0F3F4D77F5C7CF3AABA15385 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 036AE232CCFD71C2AB3FE2D3 /* AppContainer.swift */; };
+		105A03ADDFD50720E18783C7 /* CoreHapticsAndAudioEngines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2273F58178EDB5109C9A2D9C /* CoreHapticsAndAudioEngines.swift */; };
+		105FFBAFAB3075C265999AA1 /* SessionConsoleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AA094B37172F9532639FFB3 /* SessionConsoleViewModel.swift */; };
+		11626B234F46C09FA162A22B /* OriginalConditionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77647CDDD3675C66D09AFA71 /* OriginalConditionCatalog.swift */; };
+		11FC5BD4C6637C9B27442EA5 /* SessionRecapAndHandoutTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76E2AA2708CC9293F3312BAF /* SessionRecapAndHandoutTests.swift */; };
+		1249C57B56FB04DA9D2D226A /* DiceWorkbenchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E7352D341E23463CC9362EB /* DiceWorkbenchView.swift */; };
+		14972D2DF7B6BA53344F8388 /* SessionPacingAndTemplatesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4E7161B5C15F201EE9A093E /* SessionPacingAndTemplatesTests.swift */; };
+		182690926EC08784088AD959 /* WikiFactionDetailAndEditorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE9FFB9D273D657D001201B8 /* WikiFactionDetailAndEditorViews.swift */; };
+		1909BC7AA3187F49295FFF7F /* WikiHubView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B4E12DB6A6A2F5B9CE641D3 /* WikiHubView.swift */; };
+		19626505D1E44071A04B729E /* OriginalSampleAtlasFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C10973870B45E27E2DEB672 /* OriginalSampleAtlasFactory.swift */; };
+		19991DBD959E61E0AF83C9E2 /* ArcaneTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6438329B57BB9EF455E2412 /* ArcaneTypography.swift */; };
+		1B08E2C9A01A9A6E9575A935 /* ArchetypeCatalogPartC.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB235137251557FB379C564E /* ArchetypeCatalogPartC.swift */; };
+		1D5FD89C0409BF93F3CC1EFE /* DomainValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = A08EA9210DBD528050D5E66A /* DomainValidator.swift */; };
+		1EA24D5E7D2EF0574B0A5EAE /* SensoryAndThemeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6468D7544B12EB7C57FB6AD9 /* SensoryAndThemeTests.swift */; };
+		1EC17343B825487DD5E664C4 /* AppIntentsAndQuickDiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC65126F1A21D523EE532183 /* AppIntentsAndQuickDiceTests.swift */; };
+		1EE59488D95456F31CF95925 /* ArchetypeCatalogPartB.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6B68B16497B4977A668A95 /* ArchetypeCatalogPartB.swift */; };
+		1FB9E7742538ED5FA5A9F4D2 /* ArcaneWidgetDesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA501F35049CB59C56EB25EC /* ArcaneWidgetDesignTokens.swift */; };
+		202016C2D3E32B0BC7085505 /* NPC.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9C9C16D2409FAAA3BCB45BE /* NPC.swift */; };
+		205AB5C53CFDF5B673B483DB /* ChronicleTimelineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D456071EB1D172624A7C92A8 /* ChronicleTimelineViewModel.swift */; };
+		22FE281F5EACC8BC0AD272D5 /* WidgetInteractiveIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0E3939F04C1FAF9AF97EA6A /* WidgetInteractiveIntents.swift */; };
+		236AFA8EA040A005CE8F2546 /* FateDiceWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE09CCF60BB18DD85C36D5D4 /* FateDiceWidget.swift */; };
+		237E8FF17F583A1EA31C927E /* CampaignListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16727BFC0EDD649AFA6CDF5B /* CampaignListView.swift */; };
+		23B08A4BAB3AA40AA79BD58B /* SessionDeepIntegrationAndEdgeCasesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8B52F2D44E2D48DF9AF2AE9 /* SessionDeepIntegrationAndEdgeCasesTests.swift */; };
+		25BED9F604FF051BA84C06E3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7682893420728357772318C8 /* Assets.xcassets */; };
+		25DDF17F6B1A851A8A68266D /* BestiaryCatalogPartA.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D61DB7B1ADB2B6599A2153 /* BestiaryCatalogPartA.swift */; };
+		28E62C8265A9F3614A1FF3D3 /* DomainModelsAndStrategiesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DD171558600E88E14855187 /* DomainModelsAndStrategiesTests.swift */; };
+		29A9E9A0432BA5DDAC208E72 /* BuilderFeatsAndEquipmentStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 400534FF34A18100119467DB /* BuilderFeatsAndEquipmentStepView.swift */; };
+		29CBC24D98B35A5940851826 /* ArchetypeCatalogPartA.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95735AD12E9BDB8C367341D8 /* ArchetypeCatalogPartA.swift */; };
+		2B59F467E7BFCF10037ECA1B /* SensoryDomainEventObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = D08C2CC6754CB15ABEA35321 /* SensoryDomainEventObserver.swift */; };
+		2BC1F49ACA8E54DD894202F0 /* CharacterBuilderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9EA27639AB962B6DA9538503 /* CharacterBuilderViewModel.swift */; };
+		2D6F6911FA79D3CB4446C5DD /* SessionPlayerHandoutExportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CED907B90B0EDB9F36D9054C /* SessionPlayerHandoutExportView.swift */; };
+		2ECC7B42014ABE7D7B7BE47C /* CommandStackAndEventBusTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30B05194E13270F793FFA1B6 /* CommandStackAndEventBusTests.swift */; };
+		304AA6D12B5D48CB0D3F2A29 /* LoomTableActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2F63BD63FB25AECC189165 /* LoomTableActivityAttributes.swift */; };
+		304E77B7F8DA49D5A88BF18C /* SensoryProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = D139EF9E8E7A968DEC552E38 /* SensoryProtocols.swift */; };
+		31CD2EEB48C61E8BAE4D41E3 /* DiceExpressionParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E32D0C0A92DD96ACA610FA9 /* DiceExpressionParserTests.swift */; };
+		32DCA8C3670C63DBCFC5661F /* WikiLocationDetailAndEditorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F50C5032A3D35E4A89FAAC /* WikiLocationDetailAndEditorViews.swift */; };
+		32FF687F3E076E7A8677B3BC /* ContentCatalogIntegrityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 772138177C7C2B4F0C065EFF /* ContentCatalogIntegrityTests.swift */; };
+		378ADC2B6D4A572438FAC4CF /* WidgetSnapshotModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75A9E6F672E913CFE0B86853 /* WidgetSnapshotModels.swift */; };
+		386D3134AE461A213F4BBD5D /* ChronicleAndCalendarModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD2B93B55A7D3C291965C0D8 /* ChronicleAndCalendarModels.swift */; };
+		387A6388FD42F475614FFA71 /* DiceExpressionParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8612E0FE934BCEBB0D9C0BAD /* DiceExpressionParser.swift */; };
+		3975D263CE76B7E40614B616 /* ArcaneButtonsAndCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6307564A666A9A75770690A0 /* ArcaneButtonsAndCards.swift */; };
+		3B7145F683D3D881F4219406 /* LoomTableApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA6CD4EBA03E95C99CF01F06 /* LoomTableApp.swift */; };
+		3B9C8062C6226FA89E4A147A /* SessionRuntimeCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7225142BCC536918E43FCF1C /* SessionRuntimeCommands.swift */; };
+		3BD3B2DDF5945A3A268805C5 /* CampaignLifecycleState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25DAE008541151CAF81F9DE9 /* CampaignLifecycleState.swift */; };
+		3CBD8D99FC22D9F6F0820F28 /* SessionLifecycleState.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCFB2085D9AD19AC370AD08A /* SessionLifecycleState.swift */; };
+		40330CB15F4C6E6140245D3D /* CharacterProgressionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA39CA5967C6E7A48AAA57BE /* CharacterProgressionEngine.swift */; };
+		404B7C6C931033A99BABBA76 /* DiceSessionAnalyticsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1367F3FEEA89C373A22C6439 /* DiceSessionAnalyticsCard.swift */; };
+		41389287D450A8F6628042B3 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E72F9D42469BE34F92BD1F8 /* AppRouter.swift */; };
+		41A609E98AA6FC5633ECBFEF /* CampaignCalendarEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = F51775B5E011C13F5771C72E /* CampaignCalendarEditorSheet.swift */; };
+		4255BE61784848ADA4DE4EC4 /* ArcaneInputsAndSelectors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818A51A5E5A2A6FE492213B8 /* ArcaneInputsAndSelectors.swift */; };
+		4263805D74A1BA43BA5D995A /* DiceProbabilityEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED0F9168AECD1C79D21BBB29 /* DiceProbabilityEngine.swift */; };
+		432BA14A539E5DAC81A4E02A /* NameAndHeraldryCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECC63C2E4B3FD093B0EDA2C /* NameAndHeraldryCatalog.swift */; };
+		43AE484AC73ED814FE0AC45D /* SessionRecapAggregatorEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D26220EAE9BE2E1FC286EA74 /* SessionRecapAggregatorEngine.swift */; };
+		46FEC7EFF06E1E0622CA82CD /* BestiaryCatalogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEDE40A48A29DFCDD3216235 /* BestiaryCatalogModels.swift */; };
+		48F59F00ABF26A0C7CFB9B3F /* SessionPacingAndTemplateEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAD45C997BECEB3457F7E417 /* SessionPacingAndTemplateEngine.swift */; };
+		48F7897304C5CDBC7B25151B /* WikiDeepModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA943892B1E66799A5773F1F /* WikiDeepModels.swift */; };
+		4ACB0F68F6F6C68D3AA334D5 /* SwiftDataRepositoriesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51A115BD4C11F2CAA9CCFA7E /* SwiftDataRepositoriesTests.swift */; };
+		4C4FC4D382C55E06FB428A39 /* ConstellationGraphView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88E9AA233770EA784ADF5619 /* ConstellationGraphView.swift */; };
+		4CF20C6510D2A5AAC4F016A6 /* WikiBidirectionalLinksPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 542CFC2A0BA8FB56FED01AF6 /* WikiBidirectionalLinksPanel.swift */; };
+		4D41AA20D3B83DD132209CB7 /* MainShellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0812A2BDCE2B964CF4BE947F /* MainShellView.swift */; };
+		4E631AC115E04CA0BFE65848 /* WikiNPCDetailAndEditorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0D2605EDBBC98A6A6072638 /* WikiNPCDetailAndEditorViews.swift */; };
+		5072181C25286E841109E423 /* WidgetSnapshotsAndLiveActivityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4E669179C9CB3A1791218F1 /* WidgetSnapshotsAndLiveActivityTests.swift */; };
+		53829008BDE1E9858E8461F9 /* IArcaneThemeFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51EF862EC51FC9BE02F8BEAA /* IArcaneThemeFactory.swift */; };
+		5392DD000C0287E248A07842 /* SessionWrapUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2B3596458203D51158068A8 /* SessionWrapUpViewModel.swift */; };
+		543A3C53547341FAD74A00C7 /* DiceProbabilityChartCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE4F2DEDB69D43F100309745 /* DiceProbabilityChartCanvas.swift */; };
+		553EB793C71A42A786AFA852 /* BrassSessionChronometerCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F785EC12BAA0FBA32A220F4 /* BrassSessionChronometerCanvas.swift */; };
+		57670CEEB829468468C3EFBF /* SharedAtlasGroupStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99983071CBCAE2BDCFF18F03 /* SharedAtlasGroupStorage.swift */; };
+		579EC51D4A8ABD270D1C3CDB /* QuestStateSearchCalendarTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C53C354DD572EA8E5F272C75 /* QuestStateSearchCalendarTests.swift */; };
+		592640C84C4B11CAAEE8DD76 /* CatalogSortStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43161166341E30A36D79F797 /* CatalogSortStrategy.swift */; };
+		59BD5DC1409B7B575524568E /* ChronicleEventEditorAndRecapSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A34506F00CD9BB487C5D780 /* ChronicleEventEditorAndRecapSheets.swift */; };
+		5A898ED73573DB1C7696F086 /* SessionRuntimeModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 392C587425BED4F26531C519 /* SessionRuntimeModels.swift */; };
+		5B32A2FC179FE939B5FB56B6 /* ArcaneWidgetDesignTokens.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA501F35049CB59C56EB25EC /* ArcaneWidgetDesignTokens.swift */; };
+		60D57E0E1217A535991391D5 /* StarMapAndContourCanvases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BB0C3BF41C889CF087CCCF5 /* StarMapAndContourCanvases.swift */; };
+		6191EE1A5BF8AE473F141E2D /* CharacterRestAndLevelUpSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F782B997783333A19DE2EDF /* CharacterRestAndLevelUpSheets.swift */; };
+		632ED424FA465E36B6711E5D /* AttributeGenerationStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE33898614BC3A2F60FD53E7 /* AttributeGenerationStrategy.swift */; };
+		6380D20E5741A0AB43F734D6 /* CombatDamageAndConditionSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 490E613ABB6553112F7C2E1C /* CombatDamageAndConditionSheets.swift */; };
+		63C3336A3DFB72105C6A8AFF /* SensoryProfileStrategies.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1A881BBDE1235D8F1835873 /* SensoryProfileStrategies.swift */; };
+		64BDD27F587F60DD89F53252 /* ArchetypeCatalogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BB92681C3B04E49B0B2532E /* ArchetypeCatalogModels.swift */; };
+		65754CC729126FBA4648FD8F /* BestiaryCatalogPartB.swift in Sources */ = {isa = PBXBuildFile; fileRef = 695AEFBE3F5F8F14033F430E /* BestiaryCatalogPartB.swift */; };
+		675771D31A35AAA8B0E59F06 /* CharacterFullSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC22D551F630B1A73B15A504 /* CharacterFullSheetView.swift */; };
+		681D673AB7ACEBE1BD292512 /* ConstellationGraphEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D22A1B87B252B08F08FD1F56 /* ConstellationGraphEngine.swift */; };
+		682F02691A199C1D3966E7A3 /* SpellCatalogLowCircles.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEAB08772D8112C6ACB586EA /* SpellCatalogLowCircles.swift */; };
+		6885E3FE3286CDAE664E84F4 /* SwiftDataWikiAndChronicleRepositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90CFBC17F2D0BAB143BB102D /* SwiftDataWikiAndChronicleRepositories.swift */; };
+		6ADADD72188520E2BC6E24E5 /* DeskOverviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D42C0F39B7AFA687E95C1572 /* DeskOverviewView.swift */; };
+		6B7849DC6B4E63D80BA4504A /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08660DC118FB011CCE166F39 /* Location.swift */; };
+		6BAE914E048E94264263D769 /* SpellcastingEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED64B5CCDE9E5552EBD8D95 /* SpellcastingEngine.swift */; };
+		6CD40076E258BFD305CBA15D /* CombatDamageResolutionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B021523D9CA70A3174C8AD2 /* CombatDamageResolutionEngine.swift */; };
+		6DA31EB51C54646AE1AC9345 /* CharacterViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9BF9350544BD176F01B36BA /* CharacterViewModels.swift */; };
+		6F86F30BB7B73E130EAED12E /* DiceProbabilityPreviewPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C2BB3ECEA1DAC764C6CAD8 /* DiceProbabilityPreviewPanel.swift */; };
+		7187D6375F7B1050F254A787 /* CharacterWorkbenchCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E471559BE27406794B43B64 /* CharacterWorkbenchCommands.swift */; };
+		745B7E0903991FEB2D61E92A /* DicePhysicsWorld.swift in Sources */ = {isa = PBXBuildFile; fileRef = D266EB50B5A1568620C584F7 /* DicePhysicsWorld.swift */; };
+		74BA34AACE9B3652B65E59A8 /* LoomTableActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF2F63BD63FB25AECC189165 /* LoomTableActivityAttributes.swift */; };
+		750ECD67C006381B164FF990 /* CharacterSheetModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC501A4462AAE19922246271 /* CharacterSheetModels.swift */; };
+		75C35758BEE18CDCF6AB3B3E /* Item.swift in Sources */ = {isa = PBXBuildFile; fileRef = F44EAA2AD2C6D4B8FC357823 /* Item.swift */; };
+		7696144D1A7D180A40355865 /* CombatEncounterStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1235F6D7DF10D52829EE9043 /* CombatEncounterStateMachine.swift */; };
+		77D013786B89F65A8D685F9D /* BestiaryCatalogPartC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 151C8C138D5DBAE1D6C15436 /* BestiaryCatalogPartC.swift */; };
+		7890BC436ECEC4AC97953371 /* EquipmentCatalogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAA11A214D11FBEBC8CBAD70 /* EquipmentCatalogModels.swift */; };
+		7A34658764F766A02B337161 /* GMPrepStudioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7A1D28F13F2C3607A1F89C9 /* GMPrepStudioView.swift */; };
+		7BF9E8635839BC4DBCA77E0F /* SessionWrapUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1671093C4FFABCAF9D697EF1 /* SessionWrapUpView.swift */; };
+		7C0A7127BCCF52822A8C6D44 /* CharacterVaultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9CAB263D3C35AB92CA29BB1 /* CharacterVaultView.swift */; };
+		7C52D1BC79BC734ED58B5F1A /* DiceAndCombatCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB865C1F9EA67D8434B18FF3 /* DiceAndCombatCommands.swift */; };
+		803550C8685B1BD7F022E61F /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BBCB56EAD7E4A12071DA4F2 /* OnboardingViewModel.swift */; };
+		80E622E8F64EE394841AE27F /* CharacterBuilderWorkbenchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EF9325CCA3A3A9E7A04685E /* CharacterBuilderWorkbenchView.swift */; };
+		818350AA461BAEDC9681FFE1 /* ArcaneWorkbenchComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFE8C2F0E9484FB040A1E9E1 /* ArcaneWorkbenchComponents.swift */; };
+		818AFBDE7A6F11FB696DFCF4 /* SwiftDataWorldbuildingAndTabletopRepositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62D3E4DE3C2EECB8ADDA11F8 /* SwiftDataWorldbuildingAndTabletopRepositories.swift */; };
+		835F58B9DFEB42DAC93E9C1A /* BuilderAttributesAndSkillsStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B05C4530DCE5A2F7BAE30719 /* BuilderAttributesAndSkillsStepView.swift */; };
+		84911482626CC7407CB8229A /* CombatEncounterListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 412FD9D6DEA223EF38063C09 /* CombatEncounterListView.swift */; };
+		85170509DA609E15F7C67DDB /* Faction.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4CA9FBFA39782565431413E /* Faction.swift */; };
+		858799AD1940C4749D2F28A7 /* NextGatheringWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = E796D4D12E02EA042AA8AC80 /* NextGatheringWidget.swift */; };
+		86C2DE6F9D5AAB68426B0517 /* CharacterComparisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09E09F45C1C4B8F87626AE26 /* CharacterComparisonView.swift */; };
+		88D31012E8377C75CA349F89 /* SessionAgendaTemplateSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 974E7CDFE9018F57867D2728 /* SessionAgendaTemplateSheet.swift */; };
+		89ECD471355504E94A7AC95D /* OriginalSampleLoreExpansionCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 423BC425549B19930D5B4BE4 /* OriginalSampleLoreExpansionCatalog.swift */; };
+		8B33D7DD853FCE947B9DABE6 /* AtlasSwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD238DD741E6E637F2A5D25F /* AtlasSwiftDataModels.swift */; };
+		8BA854FBF022ADC2844D3089 /* WikiQuestDetailAndEditorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6471254D575B3EB2B3F81641 /* WikiQuestDetailAndEditorViews.swift */; };
+		8E14576AD5D3689A9463BCED /* PhysicsDiceArenaCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9D10FD0883515F10D78B46E /* PhysicsDiceArenaCanvas.swift */; };
+		8E9E1A720F10F133B2BFF2E8 /* WikiHubViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 210583ADC59567C7E3E9C4EA /* WikiHubViewModel.swift */; };
+		90CE124F327B6E0CFF143F65 /* ConstellationGraphViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1833A0122F5EAC3CAB85E56 /* ConstellationGraphViewModel.swift */; };
+		92A1C0A423735861ACAC55C6 /* PersistenceJSONCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 485F2F8E6FA4DF4E52E39F4E /* PersistenceJSONCodec.swift */; };
+		945BFC7D4663DC23F49343A1 /* GMPrepAndHookEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22AC858B34F19AA567E328D6 /* GMPrepAndHookEngine.swift */; };
+		9664C6D925C6F06053EC6EB4 /* Quest.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E05FA53BFABC3D115558BFF /* Quest.swift */; };
+		99246C854376CDAD21F82AD4 /* WikiChroniclePersistenceAndCommandsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C64286C85D318E8F8B4FB86 /* WikiChroniclePersistenceAndCommandsTests.swift */; };
+		9C00B4B058E83B1758D008F8 /* CharacterArchetypeTemplates.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDB244695A6ACA36FCFEB45A /* CharacterArchetypeTemplates.swift */; };
+		9F9A213FB662DC7539F393CC /* WidgetMatrixLiveGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5508E8D948998F4748CA2B0 /* WidgetMatrixLiveGalleryView.swift */; };
+		A2986380098C9225C170E5EB /* SharedAtlasGroupStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99983071CBCAE2BDCFF18F03 /* SharedAtlasGroupStorage.swift */; };
+		A32D79AA3171F984DBE8F5A8 /* WidgetVisualComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D510EF8FF062A0FDF966F3 /* WidgetVisualComponents.swift */; };
+		A4A4CE130D6E0D291AAA03D1 /* Step3CatalogAndPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 976C5BE09A4CE326B56E0313 /* Step3CatalogAndPersistenceTests.swift */; };
+		A594C1575A158773C1A8B691 /* CombatTurnAndConditionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 133A5B7A86133D6086A510C3 /* CombatTurnAndConditionEngine.swift */; };
+		A5D2545FA967AE77C9AADA11 /* LoomTableAppIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C728555F901375F196A5356 /* LoomTableAppIntents.swift */; };
+		A760F6F1ABAC955FBCE67948 /* CharacterCombatCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CCCFCD4714CE31C5CB51B1B /* CharacterCombatCalculator.swift */; };
+		A77E4A67E4476207893BD55E /* ArcaneColorPalette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 977F82C949B6938DAE2CACA1 /* ArcaneColorPalette.swift */; };
+		A864CB1476ECAC511B537AA4 /* WidgetInteractiveIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0E3939F04C1FAF9AF97EA6A /* WidgetInteractiveIntents.swift */; };
+		A8D3AA4FACEB7E7F0C9458B9 /* LoomTableAppShortcutsProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 924E07319382F5F01E7BB0A4 /* LoomTableAppShortcutsProvider.swift */; };
+		AA824ACD713BE646A2E5BEF9 /* SharedDiceQuickEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E8ACF897F5F234B4CD0038 /* SharedDiceQuickEvaluator.swift */; };
+		AACC0D3E223DBC6EDD516253 /* SessionRuntimeTimingAndScenesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B3494B11192AA8F9407128A /* SessionRuntimeTimingAndScenesTests.swift */; };
+		AB62983EDDB2C2E7375F3FE0 /* CampaignViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE08DA381FB760452249D9FE /* CampaignViewModels.swift */; };
+		AD1B91B8D616B5C8E07BB901 /* WidgetCompanionConfigSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = D31A67E223899484B654CE18 /* WidgetCompanionConfigSheet.swift */; };
+		AF454A9AF520A51BDEE553B7 /* TabletopEngineModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = D46FB86930BB1C1570696C4B /* TabletopEngineModels.swift */; };
+		B0FE0234E70B53D66A347F9A /* DiceSigilAndSealCanvases.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15808D160563D195C30CF9A /* DiceSigilAndSealCanvases.swift */; };
+		B2BED6A4ADBF2A423AFDCCB7 /* BuilderIdentityAndArchetypeStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33CE6FDC241F6C5CC3EF0408 /* BuilderIdentityAndArchetypeStepView.swift */; };
+		B440659B483DF69B1DA14151 /* SessionViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E6A402D088774B79F536FD /* SessionViews.swift */; };
+		B5794B12A83B7F3A33F7FB7F /* WidgetSnapshotProjectionEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C5BD9E970E65C88510153B32 /* WidgetSnapshotProjectionEngine.swift */; };
+		B6AFDEC25E1E77569C3747A9 /* ConstellationGraphCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3F13989F31559F50419CFCF /* ConstellationGraphCanvas.swift */; };
+		B6DFBF88CE2A055C56A19959 /* SpellCatalogHighCircles.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD848E1D2164E4EC6996C9AA /* SpellCatalogHighCircles.swift */; };
+		B8AE2C31629DB081334EED9A /* CharacterGlanceWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD1FAF4F89CF7CD68F64909D /* CharacterGlanceWidget.swift */; };
+		B8C026372084B7B70C3BE298 /* SessionConsoleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D4AF560BFD360518B6AC51C /* SessionConsoleView.swift */; };
+		BA80985C5678A6B666E90205 /* InMemoryAtlasRepositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 905A929C698263D10CCDC016 /* InMemoryAtlasRepositories.swift */; };
+		BAD18F462CF3BC1035D96DC2 /* SharedDiceQuickEvaluator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E8ACF897F5F234B4CD0038 /* SharedDiceQuickEvaluator.swift */; };
+		BAE7DA534DEA3AF8CE9EAF4B /* CombatTrackerCommandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F90D18D65FBA3E0B5934E258 /* CombatTrackerCommandView.swift */; };
+		BC235DCE4ED95C7419A866C9 /* CampaignPulseWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341B2B18075B179C4901C71F /* CampaignPulseWidget.swift */; };
+		BCAA1BBAC45D3A763A35E3DF /* WikiAndChronicleCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EC0A6D7A1717F3EAD806420 /* WikiAndChronicleCommands.swift */; };
+		BD78DF316DD7F58B079A2867 /* CampaignEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1096A40235540031E6040B67 /* CampaignEditorSheet.swift */; };
+		BDF0EF0FFFF0EC5AB332B75A /* EquipmentWeaponsAndArmorCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5879FDE53353133C94292604 /* EquipmentWeaponsAndArmorCatalog.swift */; };
+		BDF60B35281F4157F8B49078 /* DeepLinkContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8662B007CBD3936FC8BB601 /* DeepLinkContract.swift */; };
+		C01484CAB4781D52DE89797F /* AtlasRecordMappers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F4FC83738E14A52816A69EE /* AtlasRecordMappers.swift */; };
+		C0C0E6593DDC1F436AF696CF /* LoomTableSessionLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68CA3E46A5EFBF71D9989EEF /* LoomTableSessionLiveActivity.swift */; };
+		C15E087BC2C7FB77970F1459 /* DicePresetAndHistoryPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 154947031EF405638B636C3E /* DicePresetAndHistoryPanels.swift */; };
+		C1A954A65B35C8239DD55634 /* Character.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02AA791334402D308A84727D /* Character.swift */; };
+		C237061261FCBB577F82C92A /* DiceProbabilityAndPhysicsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99977880A2DE60913BDE4521 /* DiceProbabilityAndPhysicsTests.swift */; };
+		C37C034E6141D021B7E96542 /* SpellCatalogModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = C73F99FBC4619DCEC5C4A733 /* SpellCatalogModels.swift */; };
+		C3BBE905F51AEFCA38925895 /* DomainEventBus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E7DE27100E6120958F1CF13 /* DomainEventBus.swift */; };
+		C63D3A09B548E2F09A43A492 /* BuilderSpellsAndHeraldryStepView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC2A3DEEFE1188F490C816E /* BuilderSpellsAndHeraldryStepView.swift */; };
+		C895908A5BA4CA3704C7AF7E /* CombatCreatureActionBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82934280D146D9F0A176264 /* CombatCreatureActionBar.swift */; };
+		C9DA437BD000B7209DCD649F /* CombatBestiaryAndSetupSheets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08DDCAD01D332B7E96F6F760 /* CombatBestiaryAndSetupSheets.swift */; };
+		CAB83CE1810487C2B3D36CAC /* SessionViewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BCDA433ADD4792FADA5084E /* SessionViewModels.swift */; };
+		CB40E39F79CE8B41AF63A7CB /* DicePresetCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 398CD228F1A608CE8FA14B4A /* DicePresetCatalog.swift */; };
+		CB4886B59A11E7A2AAAA15A9 /* CampaignDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B0490B141F1C822F8EEECB0 /* CampaignDetailView.swift */; };
+		CB996BD8F29D779B3CACD5BD /* BestiaryCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = A001DD975875AFA6F437B75F /* BestiaryCatalog.swift */; };
+		CC50944FEDC45F8D1BAD5895 /* AtlasDomainCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2479F0207BF7DDC59B3092E0 /* AtlasDomainCommands.swift */; };
+		CE8ED55D46A52B9B836777A8 /* LoomTableWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A976E603C577D9BE10C8E8AB /* LoomTableWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CF1A70EA59EFA14F4F30EE30 /* AtlasRepositoryProtocols.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ADD8CA4B511A54D8F5AD7D /* AtlasRepositoryProtocols.swift */; };
+		D0A6DE5B83FD8CFAF503BEAC /* ArcaneVisualDecorators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26AC015BBA8D833E431469AC /* ArcaneVisualDecorators.swift */; };
+		D29A292F00C6E0B97541E224 /* SessionTimingAndSceneEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A72EB27E56E77E7B659388D /* SessionTimingAndSceneEngine.swift */; };
+		D3B20D1278302567DAF48916 /* DomainEnums.swift in Sources */ = {isa = PBXBuildFile; fileRef = D79D647C87DA6F52481C04ED /* DomainEnums.swift */; };
+		D5B00E7333AC913FB5080E2E /* LiveActivitySessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F3CFF843F1E0826C443A499 /* LiveActivitySessionManager.swift */; };
+		D69151438E0BF8FE9B4AFDED /* SwiftDataCoreRepositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 986DD472315572061D95834C /* SwiftDataCoreRepositories.swift */; };
+		D6F3177D3F7221D53333AF73 /* WikiCrossModuleBridgeService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF38DE813625678485D5B44E /* WikiCrossModuleBridgeService.swift */; };
+		D8735ABF6CF6A1E38CFB4056 /* SessionAttendanceAndAgendaEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9429762C90B4E39637DEDC6 /* SessionAttendanceAndAgendaEngine.swift */; };
+		DA5D042B683F2525434809B7 /* WidgetVisualComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02D510EF8FF062A0FDF966F3 /* WidgetVisualComponents.swift */; };
+		DA612BA0B99157D74BE34322 /* AtlasGlobalSearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6B71683561899E3A4ADD2E3 /* AtlasGlobalSearchView.swift */; };
+		DB111F015EF70451BAE83149 /* IRulesetStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = C564203F98485C741464B82F /* IRulesetStrategy.swift */; };
+		DC7DA5036CB57184B09995FB /* Campaign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8094F8826B184536F2969AA5 /* Campaign.swift */; };
+		DDBAB09C60D0392FD4864CA0 /* CharacterDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10667463CD0C9FB02AF28EFE /* CharacterDetailView.swift */; };
+		E075AD25D976B4E1B22E19F4 /* ModuleRegistry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B37B35F4FDCFC0D25E0FF23 /* ModuleRegistry.swift */; };
+		E13D7FEEE3047AA995B745AC /* LoomTableWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A79CC6B46D7B848B5F4C6BB5 /* LoomTableWidgetsBundle.swift */; };
+		E1720F2ED48C144ED3B73ADE /* DeepLinkContract.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8662B007CBD3936FC8BB601 /* DeepLinkContract.swift */; };
+		E18E0CD39A2314BB856A2839 /* CharacterWorkbenchEnginesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B80401D870F54FF7D090B3D /* CharacterWorkbenchEnginesTests.swift */; };
+		E1B7B1AABA0D7F3B3F1DCA53 /* SessionLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ED7245EFCB5CCAE1D8FA716 /* SessionLog.swift */; };
+		E295AA2F9F3856154797C957 /* GMPrepAndSearchModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C3FE8403A790488864923D7 /* GMPrepAndSearchModels.swift */; };
+		E2CCFDB4C48137A820F099F2 /* WikiItemDetailAndEditorViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D8614D0D3154F7BC0E06D50 /* WikiItemDetailAndEditorViews.swift */; };
+		E30B0E21FB946D993A62C965 /* CampaignRosterImportSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B2AA0FF87C888599EE09509 /* CampaignRosterImportSheet.swift */; };
+		E3ED9FA952B27AF08843308C /* CharacterDetailSubpanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C1E93634432085D8EA3D4A7 /* CharacterDetailSubpanels.swift */; };
+		E4FC77A2521A8F0E37CBF0C8 /* CombatEncounter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 268CD98FA2F9BAD6E6A00D8F /* CombatEncounter.swift */; };
+		E54C2DF3A49CF156424B1FE4 /* ChronicleTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A0CC2924CAD4FE940B03DDF /* ChronicleTimelineView.swift */; };
+		E5F2114300858A9C35FCCF68 /* CombatStateMachineAndDamageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 538F5ACF0B06BDE3BB25BDFF /* CombatStateMachineAndDamageTests.swift */; };
+		E65162C358F45F315C38F1B8 /* ChronicleTimelineCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19D4C22209E8CD2CF5E0939F /* ChronicleTimelineCanvas.swift */; };
+		E656549B9E63B60E6FD24E01 /* ChronicleAutoExtractEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAEF035B43DAD88CE5C879C7 /* ChronicleAutoExtractEngine.swift */; };
+		E735A1E8E07A50B06B4016EA /* ValueObjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CEB863CE34391D8C04C1077 /* ValueObjects.swift */; };
+		E87770C799CD88C3927EDA91 /* WikiLinkTextEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03A42236AEFFC67426A188A6 /* WikiLinkTextEditor.swift */; };
+		E967AC0E77E463104A0E7AFB /* CharacterSheetComparisonService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512FACFBDDE77F72B2DFADB8 /* CharacterSheetComparisonService.swift */; };
+		E9B78D44E9454EA6853DC743 /* ArcaneAtlasShaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = 7A742A88A8BCC4E00A5B9443 /* ArcaneAtlasShaders.metal */; };
+		EAD8FAB5BE0D6527BAE39AF7 /* OnboardingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23D9F450C4943B12D22ACA01 /* OnboardingState.swift */; };
+		EC3A0D1995214A81FE384B52 /* WikiGraphAndLinksTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16EEDA2AB128C3087393A610 /* WikiGraphAndLinksTests.swift */; };
+		EE4F6ECD6C97E3ED179AB501 /* OriginalHookTableCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789F3CDA280F52341B257F17 /* OriginalHookTableCatalog.swift */; };
+		EEE05D389BE38C1405512CAB /* DiceRoll.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12B30962256A749E7102FADE /* DiceRoll.swift */; };
+		EF784529F963304930C9662D /* SpellCatalogExpanded.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19ACC54EE3A842FF70A38531 /* SpellCatalogExpanded.swift */; };
+		EFF4093A6F5448C08AA8AEAF /* AncestryAndBackgroundCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23230B1A2C99B39958191475 /* AncestryAndBackgroundCatalog.swift */; };
+		F0E7420D21F27CBAD74290CA /* GMPrepStudioViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 365F87AE57E649BA3A86A9D9 /* GMPrepStudioViewModel.swift */; };
+		F2530463C36ACEBE52551EC7 /* LoomTableFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B662C128E73E5496CC9BA09 /* LoomTableFlowUITests.swift */; };
+		F3F75B9C9EF08D557C264D0C /* CampaignCalendarEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5402F2252221A547F3A5933E /* CampaignCalendarEngine.swift */; };
+		F5F92EDAD33FF8392CA1F7B1 /* CombatTrackerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 058FB44E988AB7743E9D3D40 /* CombatTrackerViewModel.swift */; };
+		F60A1DF627947B3FCC63262C /* WidgetSnapshotModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75A9E6F672E913CFE0B86853 /* WidgetSnapshotModels.swift */; };
+		F85D6CA261AE80BCF596DB74 /* EquipmentMagicAndRelicsCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8950C39DAFB1C894DC554C49 /* EquipmentMagicAndRelicsCatalog.swift */; };
+		F9A538EC46DAA99A59A38EEC /* CommandHistoryManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC8378C873222BC41E130536 /* CommandHistoryManager.swift */; };
+		FAB79F46E5440114D8865DA1 /* FeatCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6DD961E07959C901AE9F64B /* FeatCatalog.swift */; };
+		FC260A0188555CB135B9CB3A /* WikiLinkParserAndIndexEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97C486BE16E0654D638CF79D /* WikiLinkParserAndIndexEngine.swift */; };
+		FD27AA66738CA5A086B9BF51 /* RestAndVitalityEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 749E1B80758B6B8B4BCDAB17 /* RestAndVitalityEngine.swift */; };
+		FD319BF9C03D6D1569AE9B70 /* ProceduralHeraldryCanvas.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68E3A16BDA9A1806A45204D9 /* ProceduralHeraldryCanvas.swift */; };
+		FE11DA236BADA34576F1B368 /* SessionRollAndTimelineDrawer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D74EADD1D9B48EB473ABBD40 /* SessionRollAndTimelineDrawer.swift */; };
+		FE460B5C52FBC2E5BC7F651A /* SessionHandoutCustomizationPanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = B948FD63B339CDD17F138D9C /* SessionHandoutCustomizationPanels.swift */; };
+		FE5DDB253091CFF75A9343EA /* SessionRuntimeStateMachine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C5BC4D9489DF7BDDCA01754 /* SessionRuntimeStateMachine.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0C82686D9CBF9E31C03BB60D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3714EC78BA570D72D4026511 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CB3417EF12E5B55378618A5;
+			remoteInfo = LoomTable;
+		};
+		A3016AF9AD13FE253B34A828 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3714EC78BA570D72D4026511 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6B39375ED4DDB0F39478A2E6;
+			remoteInfo = LoomTableWidgets;
+		};
+		F50276363BF7152E5471C3C3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3714EC78BA570D72D4026511 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7CB3417EF12E5B55378618A5;
+			remoteInfo = LoomTable;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		ECB6B1B8264B30D4C0C439EC /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				CE8ED55D46A52B9B836777A8 /* LoomTableWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		02AA791334402D308A84727D /* Character.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Character.swift; sourceTree = "<group>"; };
+		02D510EF8FF062A0FDF966F3 /* WidgetVisualComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetVisualComponents.swift; sourceTree = "<group>"; };
+		036AE232CCFD71C2AB3FE2D3 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		03A42236AEFFC67426A188A6 /* WikiLinkTextEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiLinkTextEditor.swift; sourceTree = "<group>"; };
+		03F50C5032A3D35E4A89FAAC /* WikiLocationDetailAndEditorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiLocationDetailAndEditorViews.swift; sourceTree = "<group>"; };
+		03FF414AD9B9545348B09AEE /* LoomTable.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LoomTable.entitlements; sourceTree = "<group>"; };
+		058FB44E988AB7743E9D3D40 /* CombatTrackerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatTrackerViewModel.swift; sourceTree = "<group>"; };
+		06D61DB7B1ADB2B6599A2153 /* BestiaryCatalogPartA.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryCatalogPartA.swift; sourceTree = "<group>"; };
+		07E6A402D088774B79F536FD /* SessionViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionViews.swift; sourceTree = "<group>"; };
+		0812A2BDCE2B964CF4BE947F /* MainShellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainShellView.swift; sourceTree = "<group>"; };
+		08660DC118FB011CCE166F39 /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+		08DDCAD01D332B7E96F6F760 /* CombatBestiaryAndSetupSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatBestiaryAndSetupSheets.swift; sourceTree = "<group>"; };
+		09E09F45C1C4B8F87626AE26 /* CharacterComparisonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterComparisonView.swift; sourceTree = "<group>"; };
+		0B4E12DB6A6A2F5B9CE641D3 /* WikiHubView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiHubView.swift; sourceTree = "<group>"; };
+		0B80401D870F54FF7D090B3D /* CharacterWorkbenchEnginesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterWorkbenchEnginesTests.swift; sourceTree = "<group>"; };
+		10667463CD0C9FB02AF28EFE /* CharacterDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDetailView.swift; sourceTree = "<group>"; };
+		1096A40235540031E6040B67 /* CampaignEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignEditorSheet.swift; sourceTree = "<group>"; };
+		1235F6D7DF10D52829EE9043 /* CombatEncounterStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatEncounterStateMachine.swift; sourceTree = "<group>"; };
+		12B30962256A749E7102FADE /* DiceRoll.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceRoll.swift; sourceTree = "<group>"; };
+		133A5B7A86133D6086A510C3 /* CombatTurnAndConditionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatTurnAndConditionEngine.swift; sourceTree = "<group>"; };
+		1367F3FEEA89C373A22C6439 /* DiceSessionAnalyticsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceSessionAnalyticsCard.swift; sourceTree = "<group>"; };
+		151C8C138D5DBAE1D6C15436 /* BestiaryCatalogPartC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryCatalogPartC.swift; sourceTree = "<group>"; };
+		154947031EF405638B636C3E /* DicePresetAndHistoryPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DicePresetAndHistoryPanels.swift; sourceTree = "<group>"; };
+		1671093C4FFABCAF9D697EF1 /* SessionWrapUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionWrapUpView.swift; sourceTree = "<group>"; };
+		16727BFC0EDD649AFA6CDF5B /* CampaignListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignListView.swift; sourceTree = "<group>"; };
+		16EEDA2AB128C3087393A610 /* WikiGraphAndLinksTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiGraphAndLinksTests.swift; sourceTree = "<group>"; };
+		19ACC54EE3A842FF70A38531 /* SpellCatalogExpanded.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellCatalogExpanded.swift; sourceTree = "<group>"; };
+		19D4C22209E8CD2CF5E0939F /* ChronicleTimelineCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleTimelineCanvas.swift; sourceTree = "<group>"; };
+		1A226E44EBA19E36C719D8CD /* WidgetMatrixEdgeCasesAndSerializationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetMatrixEdgeCasesAndSerializationTests.swift; sourceTree = "<group>"; };
+		1A72EB27E56E77E7B659388D /* SessionTimingAndSceneEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionTimingAndSceneEngine.swift; sourceTree = "<group>"; };
+		1BB0C3BF41C889CF087CCCF5 /* StarMapAndContourCanvases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StarMapAndContourCanvases.swift; sourceTree = "<group>"; };
+		1C3FE8403A790488864923D7 /* GMPrepAndSearchModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GMPrepAndSearchModels.swift; sourceTree = "<group>"; };
+		1C728555F901375F196A5356 /* LoomTableAppIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableAppIntents.swift; sourceTree = "<group>"; };
+		210583ADC59567C7E3E9C4EA /* WikiHubViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiHubViewModel.swift; sourceTree = "<group>"; };
+		2273F58178EDB5109C9A2D9C /* CoreHapticsAndAudioEngines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreHapticsAndAudioEngines.swift; sourceTree = "<group>"; };
+		22AC858B34F19AA567E328D6 /* GMPrepAndHookEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GMPrepAndHookEngine.swift; sourceTree = "<group>"; };
+		23230B1A2C99B39958191475 /* AncestryAndBackgroundCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AncestryAndBackgroundCatalog.swift; sourceTree = "<group>"; };
+		23D9F450C4943B12D22ACA01 /* OnboardingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingState.swift; sourceTree = "<group>"; };
+		23E8ACF897F5F234B4CD0038 /* SharedDiceQuickEvaluator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedDiceQuickEvaluator.swift; sourceTree = "<group>"; };
+		2479F0207BF7DDC59B3092E0 /* AtlasDomainCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasDomainCommands.swift; sourceTree = "<group>"; };
+		25DAE008541151CAF81F9DE9 /* CampaignLifecycleState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignLifecycleState.swift; sourceTree = "<group>"; };
+		268CD98FA2F9BAD6E6A00D8F /* CombatEncounter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatEncounter.swift; sourceTree = "<group>"; };
+		26AC015BBA8D833E431469AC /* ArcaneVisualDecorators.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneVisualDecorators.swift; sourceTree = "<group>"; };
+		2D8614D0D3154F7BC0E06D50 /* WikiItemDetailAndEditorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiItemDetailAndEditorViews.swift; sourceTree = "<group>"; };
+		2ECC63C2E4B3FD093B0EDA2C /* NameAndHeraldryCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameAndHeraldryCatalog.swift; sourceTree = "<group>"; };
+		303B84416B124F0B11F2DCD6 /* EquipmentGearAndRelicsCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentGearAndRelicsCatalog.swift; sourceTree = "<group>"; };
+		30B05194E13270F793FFA1B6 /* CommandStackAndEventBusTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandStackAndEventBusTests.swift; sourceTree = "<group>"; };
+		33CE6FDC241F6C5CC3EF0408 /* BuilderIdentityAndArchetypeStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderIdentityAndArchetypeStepView.swift; sourceTree = "<group>"; };
+		341B2B18075B179C4901C71F /* CampaignPulseWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignPulseWidget.swift; sourceTree = "<group>"; };
+		365F87AE57E649BA3A86A9D9 /* GMPrepStudioViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GMPrepStudioViewModel.swift; sourceTree = "<group>"; };
+		392C587425BED4F26531C519 /* SessionRuntimeModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRuntimeModels.swift; sourceTree = "<group>"; };
+		398CD228F1A608CE8FA14B4A /* DicePresetCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DicePresetCatalog.swift; sourceTree = "<group>"; };
+		3C5BC4D9489DF7BDDCA01754 /* SessionRuntimeStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRuntimeStateMachine.swift; sourceTree = "<group>"; };
+		3CEB863CE34391D8C04C1077 /* ValueObjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValueObjects.swift; sourceTree = "<group>"; };
+		3E7DE27100E6120958F1CF13 /* DomainEventBus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainEventBus.swift; sourceTree = "<group>"; };
+		3ED7245EFCB5CCAE1D8FA716 /* SessionLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLog.swift; sourceTree = "<group>"; };
+		400534FF34A18100119467DB /* BuilderFeatsAndEquipmentStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderFeatsAndEquipmentStepView.swift; sourceTree = "<group>"; };
+		412FD9D6DEA223EF38063C09 /* CombatEncounterListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatEncounterListView.swift; sourceTree = "<group>"; };
+		423BC425549B19930D5B4BE4 /* OriginalSampleLoreExpansionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginalSampleLoreExpansionCatalog.swift; sourceTree = "<group>"; };
+		43161166341E30A36D79F797 /* CatalogSortStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CatalogSortStrategy.swift; sourceTree = "<group>"; };
+		45E8DF5A2AF45CCE4CE02565 /* LoomTable.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = LoomTable.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		485F2F8E6FA4DF4E52E39F4E /* PersistenceJSONCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceJSONCodec.swift; sourceTree = "<group>"; };
+		490E613ABB6553112F7C2E1C /* CombatDamageAndConditionSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatDamageAndConditionSheets.swift; sourceTree = "<group>"; };
+		4A34506F00CD9BB487C5D780 /* ChronicleEventEditorAndRecapSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleEventEditorAndRecapSheets.swift; sourceTree = "<group>"; };
+		4CCCFCD4714CE31C5CB51B1B /* CharacterCombatCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterCombatCalculator.swift; sourceTree = "<group>"; };
+		4D4AF560BFD360518B6AC51C /* SessionConsoleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionConsoleView.swift; sourceTree = "<group>"; };
+		4DD171558600E88E14855187 /* DomainModelsAndStrategiesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelsAndStrategiesTests.swift; sourceTree = "<group>"; };
+		512FACFBDDE77F72B2DFADB8 /* CharacterSheetComparisonService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterSheetComparisonService.swift; sourceTree = "<group>"; };
+		51A115BD4C11F2CAA9CCFA7E /* SwiftDataRepositoriesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataRepositoriesTests.swift; sourceTree = "<group>"; };
+		51EF862EC51FC9BE02F8BEAA /* IArcaneThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IArcaneThemeFactory.swift; sourceTree = "<group>"; };
+		538F5ACF0B06BDE3BB25BDFF /* CombatStateMachineAndDamageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatStateMachineAndDamageTests.swift; sourceTree = "<group>"; };
+		5402F2252221A547F3A5933E /* CampaignCalendarEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignCalendarEngine.swift; sourceTree = "<group>"; };
+		542CFC2A0BA8FB56FED01AF6 /* WikiBidirectionalLinksPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiBidirectionalLinksPanel.swift; sourceTree = "<group>"; };
+		5879FDE53353133C94292604 /* EquipmentWeaponsAndArmorCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentWeaponsAndArmorCatalog.swift; sourceTree = "<group>"; };
+		5B37B35F4FDCFC0D25E0FF23 /* ModuleRegistry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleRegistry.swift; sourceTree = "<group>"; };
+		5C6371B8D78C4EBE6CD50CB7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5E72F9D42469BE34F92BD1F8 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
+		5EF9325CCA3A3A9E7A04685E /* CharacterBuilderWorkbenchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterBuilderWorkbenchView.swift; sourceTree = "<group>"; };
+		626B066CDEFA72B61111FD59 /* OnboardingFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingFlowView.swift; sourceTree = "<group>"; };
+		62D3E4DE3C2EECB8ADDA11F8 /* SwiftDataWorldbuildingAndTabletopRepositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataWorldbuildingAndTabletopRepositories.swift; sourceTree = "<group>"; };
+		6307564A666A9A75770690A0 /* ArcaneButtonsAndCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneButtonsAndCards.swift; sourceTree = "<group>"; };
+		6468D7544B12EB7C57FB6AD9 /* SensoryAndThemeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensoryAndThemeTests.swift; sourceTree = "<group>"; };
+		6471254D575B3EB2B3F81641 /* WikiQuestDetailAndEditorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiQuestDetailAndEditorViews.swift; sourceTree = "<group>"; };
+		68CA3E46A5EFBF71D9989EEF /* LoomTableSessionLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableSessionLiveActivity.swift; sourceTree = "<group>"; };
+		68E3A16BDA9A1806A45204D9 /* ProceduralHeraldryCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProceduralHeraldryCanvas.swift; sourceTree = "<group>"; };
+		68EA7F7541D4BB3D077C38D7 /* DiceWorkbenchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceWorkbenchViewModel.swift; sourceTree = "<group>"; };
+		695AEFBE3F5F8F14033F430E /* BestiaryCatalogPartB.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryCatalogPartB.swift; sourceTree = "<group>"; };
+		6B3494B11192AA8F9407128A /* SessionRuntimeTimingAndScenesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRuntimeTimingAndScenesTests.swift; sourceTree = "<group>"; };
+		6BB92681C3B04E49B0B2532E /* ArchetypeCatalogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchetypeCatalogModels.swift; sourceTree = "<group>"; };
+		6BBCB56EAD7E4A12071DA4F2 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		6C10973870B45E27E2DEB672 /* OriginalSampleAtlasFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginalSampleAtlasFactory.swift; sourceTree = "<group>"; };
+		6E7352D341E23463CC9362EB /* DiceWorkbenchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceWorkbenchView.swift; sourceTree = "<group>"; };
+		71996F95F46355D643AA8713 /* LoomTableWidgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = LoomTableWidgets.entitlements; sourceTree = "<group>"; };
+		71C2BB3ECEA1DAC764C6CAD8 /* DiceProbabilityPreviewPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceProbabilityPreviewPanel.swift; sourceTree = "<group>"; };
+		7225142BCC536918E43FCF1C /* SessionRuntimeCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRuntimeCommands.swift; sourceTree = "<group>"; };
+		749E1B80758B6B8B4BCDAB17 /* RestAndVitalityEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RestAndVitalityEngine.swift; sourceTree = "<group>"; };
+		75A9E6F672E913CFE0B86853 /* WidgetSnapshotModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotModels.swift; sourceTree = "<group>"; };
+		7682893420728357772318C8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		76E2AA2708CC9293F3312BAF /* SessionRecapAndHandoutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRecapAndHandoutTests.swift; sourceTree = "<group>"; };
+		772138177C7C2B4F0C065EFF /* ContentCatalogIntegrityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentCatalogIntegrityTests.swift; sourceTree = "<group>"; };
+		77647CDDD3675C66D09AFA71 /* OriginalConditionCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginalConditionCatalog.swift; sourceTree = "<group>"; };
+		7802CC2247E782D82D13FE1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		789F3CDA280F52341B257F17 /* OriginalHookTableCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OriginalHookTableCatalog.swift; sourceTree = "<group>"; };
+		7A742A88A8BCC4E00A5B9443 /* ArcaneAtlasShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = ArcaneAtlasShaders.metal; sourceTree = "<group>"; };
+		7B021523D9CA70A3174C8AD2 /* CombatDamageResolutionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatDamageResolutionEngine.swift; sourceTree = "<group>"; };
+		7BCDA433ADD4792FADA5084E /* SessionViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionViewModels.swift; sourceTree = "<group>"; };
+		7E32D0C0A92DD96ACA610FA9 /* DiceExpressionParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceExpressionParserTests.swift; sourceTree = "<group>"; };
+		8094F8826B184536F2969AA5 /* Campaign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Campaign.swift; sourceTree = "<group>"; };
+		818A51A5E5A2A6FE492213B8 /* ArcaneInputsAndSelectors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneInputsAndSelectors.swift; sourceTree = "<group>"; };
+		83570349473642B9D8221BD0 /* LoomTableTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LoomTableTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		85A4A8F8759E80133E1BD5DC /* CharacterEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterEditorSheet.swift; sourceTree = "<group>"; };
+		8612E0FE934BCEBB0D9C0BAD /* DiceExpressionParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceExpressionParser.swift; sourceTree = "<group>"; };
+		88E9AA233770EA784ADF5619 /* ConstellationGraphView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationGraphView.swift; sourceTree = "<group>"; };
+		88ED13317D49BFABFBB1D84D /* CombatDisplayModesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatDisplayModesView.swift; sourceTree = "<group>"; };
+		8950C39DAFB1C894DC554C49 /* EquipmentMagicAndRelicsCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentMagicAndRelicsCatalog.swift; sourceTree = "<group>"; };
+		8AA094B37172F9532639FFB3 /* SessionConsoleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionConsoleViewModel.swift; sourceTree = "<group>"; };
+		8B662C128E73E5496CC9BA09 /* LoomTableFlowUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableFlowUITests.swift; sourceTree = "<group>"; };
+		8C1E93634432085D8EA3D4A7 /* CharacterDetailSubpanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterDetailSubpanels.swift; sourceTree = "<group>"; };
+		8DC2A3DEEFE1188F490C816E /* BuilderSpellsAndHeraldryStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderSpellsAndHeraldryStepView.swift; sourceTree = "<group>"; };
+		8E471559BE27406794B43B64 /* CharacterWorkbenchCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterWorkbenchCommands.swift; sourceTree = "<group>"; };
+		8EC0A6D7A1717F3EAD806420 /* WikiAndChronicleCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiAndChronicleCommands.swift; sourceTree = "<group>"; };
+		8F785EC12BAA0FBA32A220F4 /* BrassSessionChronometerCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrassSessionChronometerCanvas.swift; sourceTree = "<group>"; };
+		905A929C698263D10CCDC016 /* InMemoryAtlasRepositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InMemoryAtlasRepositories.swift; sourceTree = "<group>"; };
+		90CFBC17F2D0BAB143BB102D /* SwiftDataWikiAndChronicleRepositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataWikiAndChronicleRepositories.swift; sourceTree = "<group>"; };
+		924E07319382F5F01E7BB0A4 /* LoomTableAppShortcutsProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableAppShortcutsProvider.swift; sourceTree = "<group>"; };
+		95735AD12E9BDB8C367341D8 /* ArchetypeCatalogPartA.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchetypeCatalogPartA.swift; sourceTree = "<group>"; };
+		974E7CDFE9018F57867D2728 /* SessionAgendaTemplateSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionAgendaTemplateSheet.swift; sourceTree = "<group>"; };
+		976C5BE09A4CE326B56E0313 /* Step3CatalogAndPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Step3CatalogAndPersistenceTests.swift; sourceTree = "<group>"; };
+		977F82C949B6938DAE2CACA1 /* ArcaneColorPalette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneColorPalette.swift; sourceTree = "<group>"; };
+		97ADD8CA4B511A54D8F5AD7D /* AtlasRepositoryProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasRepositoryProtocols.swift; sourceTree = "<group>"; };
+		97C486BE16E0654D638CF79D /* WikiLinkParserAndIndexEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiLinkParserAndIndexEngine.swift; sourceTree = "<group>"; };
+		986DD472315572061D95834C /* SwiftDataCoreRepositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataCoreRepositories.swift; sourceTree = "<group>"; };
+		99977880A2DE60913BDE4521 /* DiceProbabilityAndPhysicsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceProbabilityAndPhysicsTests.swift; sourceTree = "<group>"; };
+		99983071CBCAE2BDCFF18F03 /* SharedAtlasGroupStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedAtlasGroupStorage.swift; sourceTree = "<group>"; };
+		9A0CC2924CAD4FE940B03DDF /* ChronicleTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleTimelineView.swift; sourceTree = "<group>"; };
+		9B0490B141F1C822F8EEECB0 /* CampaignDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignDetailView.swift; sourceTree = "<group>"; };
+		9B2AA0FF87C888599EE09509 /* CampaignRosterImportSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignRosterImportSheet.swift; sourceTree = "<group>"; };
+		9C64286C85D318E8F8B4FB86 /* WikiChroniclePersistenceAndCommandsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiChroniclePersistenceAndCommandsTests.swift; sourceTree = "<group>"; };
+		9E05FA53BFABC3D115558BFF /* Quest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Quest.swift; sourceTree = "<group>"; };
+		9EA27639AB962B6DA9538503 /* CharacterBuilderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterBuilderViewModel.swift; sourceTree = "<group>"; };
+		9ED64B5CCDE9E5552EBD8D95 /* SpellcastingEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellcastingEngine.swift; sourceTree = "<group>"; };
+		9F3CFF843F1E0826C443A499 /* LiveActivitySessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivitySessionManager.swift; sourceTree = "<group>"; };
+		9F4FC83738E14A52816A69EE /* AtlasRecordMappers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasRecordMappers.swift; sourceTree = "<group>"; };
+		9F782B997783333A19DE2EDF /* CharacterRestAndLevelUpSheets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterRestAndLevelUpSheets.swift; sourceTree = "<group>"; };
+		9FD34E9E9A4E8FA3008D79FD /* BattleParchmentThemeFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BattleParchmentThemeFactory.swift; sourceTree = "<group>"; };
+		A001DD975875AFA6F437B75F /* BestiaryCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryCatalog.swift; sourceTree = "<group>"; };
+		A08EA9210DBD528050D5E66A /* DomainValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainValidator.swift; sourceTree = "<group>"; };
+		A1833A0122F5EAC3CAB85E56 /* ConstellationGraphViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationGraphViewModel.swift; sourceTree = "<group>"; };
+		A1A881BBDE1235D8F1835873 /* SensoryProfileStrategies.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensoryProfileStrategies.swift; sourceTree = "<group>"; };
+		A79CC6B46D7B848B5F4C6BB5 /* LoomTableWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableWidgetsBundle.swift; sourceTree = "<group>"; };
+		A976E603C577D9BE10C8E8AB /* LoomTableWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = LoomTableWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9CAB263D3C35AB92CA29BB1 /* CharacterVaultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterVaultView.swift; sourceTree = "<group>"; };
+		AAEF035B43DAD88CE5C879C7 /* ChronicleAutoExtractEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleAutoExtractEngine.swift; sourceTree = "<group>"; };
+		AB235137251557FB379C564E /* ArchetypeCatalogPartC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchetypeCatalogPartC.swift; sourceTree = "<group>"; };
+		AB9CD16736C4173D2E9FA711 /* ArcaneDataAndChromeComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneDataAndChromeComponents.swift; sourceTree = "<group>"; };
+		AC22D551F630B1A73B15A504 /* CharacterFullSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterFullSheetView.swift; sourceTree = "<group>"; };
+		AD1FAF4F89CF7CD68F64909D /* CharacterGlanceWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterGlanceWidget.swift; sourceTree = "<group>"; };
+		AE33898614BC3A2F60FD53E7 /* AttributeGenerationStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributeGenerationStrategy.swift; sourceTree = "<group>"; };
+		AEDE40A48A29DFCDD3216235 /* BestiaryCatalogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BestiaryCatalogModels.swift; sourceTree = "<group>"; };
+		AF38DE813625678485D5B44E /* WikiCrossModuleBridgeService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiCrossModuleBridgeService.swift; sourceTree = "<group>"; };
+		B05C4530DCE5A2F7BAE30719 /* BuilderAttributesAndSkillsStepView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BuilderAttributesAndSkillsStepView.swift; sourceTree = "<group>"; };
+		B7A1D28F13F2C3607A1F89C9 /* GMPrepStudioView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GMPrepStudioView.swift; sourceTree = "<group>"; };
+		B82934280D146D9F0A176264 /* CombatCreatureActionBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatCreatureActionBar.swift; sourceTree = "<group>"; };
+		B8B52F2D44E2D48DF9AF2AE9 /* SessionDeepIntegrationAndEdgeCasesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionDeepIntegrationAndEdgeCasesTests.swift; sourceTree = "<group>"; };
+		B948FD63B339CDD17F138D9C /* SessionHandoutCustomizationPanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionHandoutCustomizationPanels.swift; sourceTree = "<group>"; };
+		B9BF9350544BD176F01B36BA /* CharacterViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterViewModels.swift; sourceTree = "<group>"; };
+		BA501F35049CB59C56EB25EC /* ArcaneWidgetDesignTokens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneWidgetDesignTokens.swift; sourceTree = "<group>"; };
+		BA6CD4EBA03E95C99CF01F06 /* LoomTableApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableApp.swift; sourceTree = "<group>"; };
+		BC501A4462AAE19922246271 /* CharacterSheetModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterSheetModels.swift; sourceTree = "<group>"; };
+		BC65126F1A21D523EE532183 /* AppIntentsAndQuickDiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIntentsAndQuickDiceTests.swift; sourceTree = "<group>"; };
+		BE4F2DEDB69D43F100309745 /* DiceProbabilityChartCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceProbabilityChartCanvas.swift; sourceTree = "<group>"; };
+		C01CC0BE2FA4E99B0DA1D575 /* AtlasGlobalSearchEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasGlobalSearchEngine.swift; sourceTree = "<group>"; };
+		C0E3939F04C1FAF9AF97EA6A /* WidgetInteractiveIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetInteractiveIntents.swift; sourceTree = "<group>"; };
+		C2B3596458203D51158068A8 /* SessionWrapUpViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionWrapUpViewModel.swift; sourceTree = "<group>"; };
+		C3DF90A6AC15CA1A35608F2F /* AtlasGlobalSearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasGlobalSearchViewModel.swift; sourceTree = "<group>"; };
+		C44F083FC0C53FE98C1C7993 /* WikiParchmentExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiParchmentExportView.swift; sourceTree = "<group>"; };
+		C4E7161B5C15F201EE9A093E /* SessionPacingAndTemplatesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPacingAndTemplatesTests.swift; sourceTree = "<group>"; };
+		C53C354DD572EA8E5F272C75 /* QuestStateSearchCalendarTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestStateSearchCalendarTests.swift; sourceTree = "<group>"; };
+		C5508E8D948998F4748CA2B0 /* WidgetMatrixLiveGalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetMatrixLiveGalleryView.swift; sourceTree = "<group>"; };
+		C564203F98485C741464B82F /* IRulesetStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IRulesetStrategy.swift; sourceTree = "<group>"; };
+		C5BD9E970E65C88510153B32 /* WidgetSnapshotProjectionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotProjectionEngine.swift; sourceTree = "<group>"; };
+		C6438329B57BB9EF455E2412 /* ArcaneTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneTypography.swift; sourceTree = "<group>"; };
+		C73F99FBC4619DCEC5C4A733 /* SpellCatalogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellCatalogModels.swift; sourceTree = "<group>"; };
+		C8B398881B96469406E72A36 /* LoomTableUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = LoomTableUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9429762C90B4E39637DEDC6 /* SessionAttendanceAndAgendaEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionAttendanceAndAgendaEngine.swift; sourceTree = "<group>"; };
+		CAD45C997BECEB3457F7E417 /* SessionPacingAndTemplateEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPacingAndTemplateEngine.swift; sourceTree = "<group>"; };
+		CB865C1F9EA67D8434B18FF3 /* DiceAndCombatCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceAndCombatCommands.swift; sourceTree = "<group>"; };
+		CD2B93B55A7D3C291965C0D8 /* ChronicleAndCalendarModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleAndCalendarModels.swift; sourceTree = "<group>"; };
+		CDB244695A6ACA36FCFEB45A /* CharacterArchetypeTemplates.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterArchetypeTemplates.swift; sourceTree = "<group>"; };
+		CEAB08772D8112C6ACB586EA /* SpellCatalogLowCircles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellCatalogLowCircles.swift; sourceTree = "<group>"; };
+		CED907B90B0EDB9F36D9054C /* SessionPlayerHandoutExportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionPlayerHandoutExportView.swift; sourceTree = "<group>"; };
+		D08C2CC6754CB15ABEA35321 /* SensoryDomainEventObserver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensoryDomainEventObserver.swift; sourceTree = "<group>"; };
+		D0D2605EDBBC98A6A6072638 /* WikiNPCDetailAndEditorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiNPCDetailAndEditorViews.swift; sourceTree = "<group>"; };
+		D139EF9E8E7A968DEC552E38 /* SensoryProtocols.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SensoryProtocols.swift; sourceTree = "<group>"; };
+		D15808D160563D195C30CF9A /* DiceSigilAndSealCanvases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceSigilAndSealCanvases.swift; sourceTree = "<group>"; };
+		D22A1B87B252B08F08FD1F56 /* ConstellationGraphEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationGraphEngine.swift; sourceTree = "<group>"; };
+		D26220EAE9BE2E1FC286EA74 /* SessionRecapAggregatorEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRecapAggregatorEngine.swift; sourceTree = "<group>"; };
+		D266EB50B5A1568620C584F7 /* DicePhysicsWorld.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DicePhysicsWorld.swift; sourceTree = "<group>"; };
+		D31A67E223899484B654CE18 /* WidgetCompanionConfigSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetCompanionConfigSheet.swift; sourceTree = "<group>"; };
+		D42C0F39B7AFA687E95C1572 /* DeskOverviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeskOverviewView.swift; sourceTree = "<group>"; };
+		D456071EB1D172624A7C92A8 /* ChronicleTimelineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChronicleTimelineViewModel.swift; sourceTree = "<group>"; };
+		D46FB86930BB1C1570696C4B /* TabletopEngineModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabletopEngineModels.swift; sourceTree = "<group>"; };
+		D4CA9FBFA39782565431413E /* Faction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Faction.swift; sourceTree = "<group>"; };
+		D6DD961E07959C901AE9F64B /* FeatCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeatCatalog.swift; sourceTree = "<group>"; };
+		D74EADD1D9B48EB473ABBD40 /* SessionRollAndTimelineDrawer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionRollAndTimelineDrawer.swift; sourceTree = "<group>"; };
+		D79D647C87DA6F52481C04ED /* DomainEnums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainEnums.swift; sourceTree = "<group>"; };
+		DA39CA5967C6E7A48AAA57BE /* CharacterProgressionEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CharacterProgressionEngine.swift; sourceTree = "<group>"; };
+		DAA11A214D11FBEBC8CBAD70 /* EquipmentCatalogModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EquipmentCatalogModels.swift; sourceTree = "<group>"; };
+		DC8378C873222BC41E130536 /* CommandHistoryManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommandHistoryManager.swift; sourceTree = "<group>"; };
+		DCFB2085D9AD19AC370AD08A /* SessionLifecycleState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLifecycleState.swift; sourceTree = "<group>"; };
+		DD238DD741E6E637F2A5D25F /* AtlasSwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasSwiftDataModels.swift; sourceTree = "<group>"; };
+		DD848E1D2164E4EC6996C9AA /* SpellCatalogHighCircles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellCatalogHighCircles.swift; sourceTree = "<group>"; };
+		DE09CCF60BB18DD85C36D5D4 /* FateDiceWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FateDiceWidget.swift; sourceTree = "<group>"; };
+		DE9FFB9D273D657D001201B8 /* WikiFactionDetailAndEditorViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiFactionDetailAndEditorViews.swift; sourceTree = "<group>"; };
+		DFE8C2F0E9484FB040A1E9E1 /* ArcaneWorkbenchComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArcaneWorkbenchComponents.swift; sourceTree = "<group>"; };
+		E3F13989F31559F50419CFCF /* ConstellationGraphCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstellationGraphCanvas.swift; sourceTree = "<group>"; };
+		E6B71683561899E3A4ADD2E3 /* AtlasGlobalSearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AtlasGlobalSearchView.swift; sourceTree = "<group>"; };
+		E796D4D12E02EA042AA8AC80 /* NextGatheringWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextGatheringWidget.swift; sourceTree = "<group>"; };
+		EA943892B1E66799A5773F1F /* WikiDeepModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WikiDeepModels.swift; sourceTree = "<group>"; };
+		ED0F9168AECD1C79D21BBB29 /* DiceProbabilityEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiceProbabilityEngine.swift; sourceTree = "<group>"; };
+		EE08DA381FB760452249D9FE /* CampaignViewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignViewModels.swift; sourceTree = "<group>"; };
+		EE6B68B16497B4977A668A95 /* ArchetypeCatalogPartB.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchetypeCatalogPartB.swift; sourceTree = "<group>"; };
+		F27CABDF6F32E7D04DCB62C4 /* QuestLifecycleStateMachine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuestLifecycleStateMachine.swift; sourceTree = "<group>"; };
+		F44EAA2AD2C6D4B8FC357823 /* Item.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Item.swift; sourceTree = "<group>"; };
+		F4E669179C9CB3A1791218F1 /* WidgetSnapshotsAndLiveActivityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSnapshotsAndLiveActivityTests.swift; sourceTree = "<group>"; };
+		F51775B5E011C13F5771C72E /* CampaignCalendarEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CampaignCalendarEditorSheet.swift; sourceTree = "<group>"; };
+		F8662B007CBD3936FC8BB601 /* DeepLinkContract.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeepLinkContract.swift; sourceTree = "<group>"; };
+		F90D18D65FBA3E0B5934E258 /* CombatTrackerCommandView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CombatTrackerCommandView.swift; sourceTree = "<group>"; };
+		F9C9C16D2409FAAA3BCB45BE /* NPC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NPC.swift; sourceTree = "<group>"; };
+		F9D10FD0883515F10D78B46E /* PhysicsDiceArenaCanvas.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhysicsDiceArenaCanvas.swift; sourceTree = "<group>"; };
+		FF2F63BD63FB25AECC189165 /* LoomTableActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoomTableActivityAttributes.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0BBCD3E084D91DACA041FBD8 /* schema */ = {
+			isa = PBXGroup;
+			children = (
+				DD238DD741E6E637F2A5D25F /* AtlasSwiftDataModels.swift */,
+			);
+			path = schema;
+			sourceTree = "<group>";
+		};
+		1024388B8C0EC063058584F5 /* LoomTableWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				FACBA82A632BBAB168656514 /* Resources */,
+				341B2B18075B179C4901C71F /* CampaignPulseWidget.swift */,
+				AD1FAF4F89CF7CD68F64909D /* CharacterGlanceWidget.swift */,
+				DE09CCF60BB18DD85C36D5D4 /* FateDiceWidget.swift */,
+				68CA3E46A5EFBF71D9989EEF /* LoomTableSessionLiveActivity.swift */,
+				A79CC6B46D7B848B5F4C6BB5 /* LoomTableWidgetsBundle.swift */,
+				E796D4D12E02EA042AA8AC80 /* NextGatheringWidget.swift */,
+			);
+			path = LoomTableWidgets;
+			sourceTree = "<group>";
+		};
+		198580490B3244D3C065ED13 /* LoomTableShared */ = {
+			isa = PBXGroup;
+			children = (
+				BA501F35049CB59C56EB25EC /* ArcaneWidgetDesignTokens.swift */,
+				F8662B007CBD3936FC8BB601 /* DeepLinkContract.swift */,
+				FF2F63BD63FB25AECC189165 /* LoomTableActivityAttributes.swift */,
+				99983071CBCAE2BDCFF18F03 /* SharedAtlasGroupStorage.swift */,
+				23E8ACF897F5F234B4CD0038 /* SharedDiceQuickEvaluator.swift */,
+				C0E3939F04C1FAF9AF97EA6A /* WidgetInteractiveIntents.swift */,
+				75A9E6F672E913CFE0B86853 /* WidgetSnapshotModels.swift */,
+				02D510EF8FF062A0FDF966F3 /* WidgetVisualComponents.swift */,
+			);
+			path = LoomTableShared;
+			sourceTree = "<group>";
+		};
+		1A7563BE08439CBA5A7CDE22 /* combat */ = {
+			isa = PBXGroup;
+			children = (
+				08DDCAD01D332B7E96F6F760 /* CombatBestiaryAndSetupSheets.swift */,
+				B82934280D146D9F0A176264 /* CombatCreatureActionBar.swift */,
+				490E613ABB6553112F7C2E1C /* CombatDamageAndConditionSheets.swift */,
+				88ED13317D49BFABFBB1D84D /* CombatDisplayModesView.swift */,
+				412FD9D6DEA223EF38063C09 /* CombatEncounterListView.swift */,
+				F90D18D65FBA3E0B5934E258 /* CombatTrackerCommandView.swift */,
+				058FB44E988AB7743E9D3D40 /* CombatTrackerViewModel.swift */,
+			);
+			path = combat;
+			sourceTree = "<group>";
+		};
+		1CF347568C2AA59705DA3F86 /* commands */ = {
+			isa = PBXGroup;
+			children = (
+				2479F0207BF7DDC59B3092E0 /* AtlasDomainCommands.swift */,
+				8E471559BE27406794B43B64 /* CharacterWorkbenchCommands.swift */,
+				DC8378C873222BC41E130536 /* CommandHistoryManager.swift */,
+				CB865C1F9EA67D8434B18FF3 /* DiceAndCombatCommands.swift */,
+				7225142BCC536918E43FCF1C /* SessionRuntimeCommands.swift */,
+				8EC0A6D7A1717F3EAD806420 /* WikiAndChronicleCommands.swift */,
+			);
+			path = commands;
+			sourceTree = "<group>";
+		};
+		1E89167E262781DDFE9827F3 /* canvas */ = {
+			isa = PBXGroup;
+			children = (
+				8F785EC12BAA0FBA32A220F4 /* BrassSessionChronometerCanvas.swift */,
+				19D4C22209E8CD2CF5E0939F /* ChronicleTimelineCanvas.swift */,
+				E3F13989F31559F50419CFCF /* ConstellationGraphCanvas.swift */,
+				BE4F2DEDB69D43F100309745 /* DiceProbabilityChartCanvas.swift */,
+				D15808D160563D195C30CF9A /* DiceSigilAndSealCanvases.swift */,
+				F9D10FD0883515F10D78B46E /* PhysicsDiceArenaCanvas.swift */,
+				68E3A16BDA9A1806A45204D9 /* ProceduralHeraldryCanvas.swift */,
+				1BB0C3BF41C889CF087CCCF5 /* StarMapAndContourCanvases.swift */,
+			);
+			path = canvas;
+			sourceTree = "<group>";
+		};
+		1F024F5A5A93A8869901EA0F /* intents */ = {
+			isa = PBXGroup;
+			children = (
+				1C728555F901375F196A5356 /* LoomTableAppIntents.swift */,
+				924E07319382F5F01E7BB0A4 /* LoomTableAppShortcutsProvider.swift */,
+			);
+			path = intents;
+			sourceTree = "<group>";
+		};
+		25EA16A03149226396446BAA /* shell */ = {
+			isa = PBXGroup;
+			children = (
+				D42C0F39B7AFA687E95C1572 /* DeskOverviewView.swift */,
+				0812A2BDCE2B964CF4BE947F /* MainShellView.swift */,
+			);
+			path = shell;
+			sourceTree = "<group>";
+		};
+		2D1A79636151F24C0D06740A /* domain */ = {
+			isa = PBXGroup;
+			children = (
+				C2AC1C893DA1937D84125933 /* models */,
+				EFC602323756A0C9BCD4EF7B /* repositories */,
+				B2FD1908A6CC95BB341A5A22 /* services */,
+				327CB1654B9C454CE48E2D17 /* states */,
+				9F3E3A0087301D984431FC32 /* strategies */,
+			);
+			path = domain;
+			sourceTree = "<group>";
+		};
+		2EFFBC51D48CD0EB5F3AFC3B /* events */ = {
+			isa = PBXGroup;
+			children = (
+				3E7DE27100E6120958F1CF13 /* DomainEventBus.swift */,
+			);
+			path = events;
+			sourceTree = "<group>";
+		};
+		30D7D7F89527AE9028122CD6 /* seed */ = {
+			isa = PBXGroup;
+			children = (
+				CDB244695A6ACA36FCFEB45A /* CharacterArchetypeTemplates.swift */,
+				6C10973870B45E27E2DEB672 /* OriginalSampleAtlasFactory.swift */,
+			);
+			path = seed;
+			sourceTree = "<group>";
+		};
+		327CB1654B9C454CE48E2D17 /* states */ = {
+			isa = PBXGroup;
+			children = (
+				25DAE008541151CAF81F9DE9 /* CampaignLifecycleState.swift */,
+				23D9F450C4943B12D22ACA01 /* OnboardingState.swift */,
+				F27CABDF6F32E7D04DCB62C4 /* QuestLifecycleStateMachine.swift */,
+				DCFB2085D9AD19AC370AD08A /* SessionLifecycleState.swift */,
+				3C5BC4D9489DF7BDDCA01754 /* SessionRuntimeStateMachine.swift */,
+			);
+			path = states;
+			sourceTree = "<group>";
+		};
+		384CBB72F599BCE43C8F06B5 /* persistence */ = {
+			isa = PBXGroup;
+			children = (
+				DC53C78AE4DA6ADAE078280F /* mappers */,
+				816A642EEB10EDA5D533381A /* repositories */,
+				0BBCD3E084D91DACA041FBD8 /* schema */,
+			);
+			path = persistence;
+			sourceTree = "<group>";
+		};
+		38F87201737C41F15A423A92 /* components */ = {
+			isa = PBXGroup;
+			children = (
+				6307564A666A9A75770690A0 /* ArcaneButtonsAndCards.swift */,
+				AB9CD16736C4173D2E9FA711 /* ArcaneDataAndChromeComponents.swift */,
+				818A51A5E5A2A6FE492213B8 /* ArcaneInputsAndSelectors.swift */,
+				DFE8C2F0E9484FB040A1E9E1 /* ArcaneWorkbenchComponents.swift */,
+				03A42236AEFFC67426A188A6 /* WikiLinkTextEditor.swift */,
+			);
+			path = components;
+			sourceTree = "<group>";
+		};
+		43A3B1F4AB2DA7D4E2255C8E /* engines */ = {
+			isa = PBXGroup;
+			children = (
+				2273F58178EDB5109C9A2D9C /* CoreHapticsAndAudioEngines.swift */,
+			);
+			path = engines;
+			sourceTree = "<group>";
+		};
+		4C225DD8448AAFD8AE2338D4 /* wiki */ = {
+			isa = PBXGroup;
+			children = (
+				E6B71683561899E3A4ADD2E3 /* AtlasGlobalSearchView.swift */,
+				C3DF90A6AC15CA1A35608F2F /* AtlasGlobalSearchViewModel.swift */,
+				88E9AA233770EA784ADF5619 /* ConstellationGraphView.swift */,
+				A1833A0122F5EAC3CAB85E56 /* ConstellationGraphViewModel.swift */,
+				B7A1D28F13F2C3607A1F89C9 /* GMPrepStudioView.swift */,
+				365F87AE57E649BA3A86A9D9 /* GMPrepStudioViewModel.swift */,
+				542CFC2A0BA8FB56FED01AF6 /* WikiBidirectionalLinksPanel.swift */,
+				DE9FFB9D273D657D001201B8 /* WikiFactionDetailAndEditorViews.swift */,
+				0B4E12DB6A6A2F5B9CE641D3 /* WikiHubView.swift */,
+				210583ADC59567C7E3E9C4EA /* WikiHubViewModel.swift */,
+				2D8614D0D3154F7BC0E06D50 /* WikiItemDetailAndEditorViews.swift */,
+				03F50C5032A3D35E4A89FAAC /* WikiLocationDetailAndEditorViews.swift */,
+				D0D2605EDBBC98A6A6072638 /* WikiNPCDetailAndEditorViews.swift */,
+				C44F083FC0C53FE98C1C7993 /* WikiParchmentExportView.swift */,
+				6471254D575B3EB2B3F81641 /* WikiQuestDetailAndEditorViews.swift */,
+			);
+			path = wiki;
+			sourceTree = "<group>";
+		};
+		4C974368A580241A3F2FA8B2 /* sensory_engine */ = {
+			isa = PBXGroup;
+			children = (
+				43A3B1F4AB2DA7D4E2255C8E /* engines */,
+				C9436D93179A314117E6E283 /* observers */,
+				D091E492129EABE9606EF5E9 /* protocols */,
+				77948B8DAC335CEDEF16E63D /* strategies */,
+			);
+			path = sensory_engine;
+			sourceTree = "<group>";
+		};
+		4FB96D352B49C9DD53009EE1 /* characters */ = {
+			isa = PBXGroup;
+			children = (
+				6D50823552820D048ADC28A4 /* sheets */,
+				8881C57E627698733DBFF650 /* workbench */,
+				8C1E93634432085D8EA3D4A7 /* CharacterDetailSubpanels.swift */,
+				10667463CD0C9FB02AF28EFE /* CharacterDetailView.swift */,
+				85A4A8F8759E80133E1BD5DC /* CharacterEditorSheet.swift */,
+				A9CAB263D3C35AB92CA29BB1 /* CharacterVaultView.swift */,
+				B9BF9350544BD176F01B36BA /* CharacterViewModels.swift */,
+			);
+			path = characters;
+			sourceTree = "<group>";
+		};
+		4FD400EA96C536E312D3F12F /* chronicle */ = {
+			isa = PBXGroup;
+			children = (
+				F51775B5E011C13F5771C72E /* CampaignCalendarEditorSheet.swift */,
+				4A34506F00CD9BB487C5D780 /* ChronicleEventEditorAndRecapSheets.swift */,
+				9A0CC2924CAD4FE940B03DDF /* ChronicleTimelineView.swift */,
+				D456071EB1D172624A7C92A8 /* ChronicleTimelineViewModel.swift */,
+			);
+			path = chronicle;
+			sourceTree = "<group>";
+		};
+		55FAF980E1B7B1DBE17A8067 /* design_system */ = {
+			isa = PBXGroup;
+			children = (
+				1E89167E262781DDFE9827F3 /* canvas */,
+				38F87201737C41F15A423A92 /* components */,
+				698F2E7BF45A11772BC0A132 /* decorators */,
+				E8553BB0B8326E9549015696 /* factory */,
+				9B8C32C7305EC26A26B6DC33 /* tokens */,
+			);
+			path = design_system;
+			sourceTree = "<group>";
+		};
+		58D71D25DAC9236887BBBEE1 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7EF3D845700218E89D7F244C /* Shaders */,
+				7682893420728357772318C8 /* Assets.xcassets */,
+				7802CC2247E782D82D13FE1B /* Info.plist */,
+				03FF414AD9B9545348B09AEE /* LoomTable.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5B574EE7A139638E2B3336BB /* content */ = {
+			isa = PBXGroup;
+			children = (
+				23230B1A2C99B39958191475 /* AncestryAndBackgroundCatalog.swift */,
+				6BB92681C3B04E49B0B2532E /* ArchetypeCatalogModels.swift */,
+				95735AD12E9BDB8C367341D8 /* ArchetypeCatalogPartA.swift */,
+				EE6B68B16497B4977A668A95 /* ArchetypeCatalogPartB.swift */,
+				AB235137251557FB379C564E /* ArchetypeCatalogPartC.swift */,
+				A001DD975875AFA6F437B75F /* BestiaryCatalog.swift */,
+				AEDE40A48A29DFCDD3216235 /* BestiaryCatalogModels.swift */,
+				06D61DB7B1ADB2B6599A2153 /* BestiaryCatalogPartA.swift */,
+				695AEFBE3F5F8F14033F430E /* BestiaryCatalogPartB.swift */,
+				151C8C138D5DBAE1D6C15436 /* BestiaryCatalogPartC.swift */,
+				398CD228F1A608CE8FA14B4A /* DicePresetCatalog.swift */,
+				DAA11A214D11FBEBC8CBAD70 /* EquipmentCatalogModels.swift */,
+				303B84416B124F0B11F2DCD6 /* EquipmentGearAndRelicsCatalog.swift */,
+				8950C39DAFB1C894DC554C49 /* EquipmentMagicAndRelicsCatalog.swift */,
+				5879FDE53353133C94292604 /* EquipmentWeaponsAndArmorCatalog.swift */,
+				D6DD961E07959C901AE9F64B /* FeatCatalog.swift */,
+				2ECC63C2E4B3FD093B0EDA2C /* NameAndHeraldryCatalog.swift */,
+				77647CDDD3675C66D09AFA71 /* OriginalConditionCatalog.swift */,
+				789F3CDA280F52341B257F17 /* OriginalHookTableCatalog.swift */,
+				423BC425549B19930D5B4BE4 /* OriginalSampleLoreExpansionCatalog.swift */,
+				19ACC54EE3A842FF70A38531 /* SpellCatalogExpanded.swift */,
+				DD848E1D2164E4EC6996C9AA /* SpellCatalogHighCircles.swift */,
+				CEAB08772D8112C6ACB586EA /* SpellCatalogLowCircles.swift */,
+				C73F99FBC4619DCEC5C4A733 /* SpellCatalogModels.swift */,
+			);
+			path = content;
+			sourceTree = "<group>";
+		};
+		601DAACA427ABF63DF3F6A77 /* features */ = {
+			isa = PBXGroup;
+			children = (
+				E09F18CABD037BE2C52B5E34 /* campaigns */,
+				4FB96D352B49C9DD53009EE1 /* characters */,
+				4FD400EA96C536E312D3F12F /* chronicle */,
+				1A7563BE08439CBA5A7CDE22 /* combat */,
+				931300987CE0B04EB38D97E9 /* dice */,
+				AC515DB89084C55F7CA7167C /* onboarding */,
+				8EB6664FFB87DBB6EBB26DA8 /* sessions */,
+				25EA16A03149226396446BAA /* shell */,
+				4C225DD8448AAFD8AE2338D4 /* wiki */,
+			);
+			path = features;
+			sourceTree = "<group>";
+		};
+		672435056D0F29E57F08F482 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				45E8DF5A2AF45CCE4CE02565 /* LoomTable.app */,
+				83570349473642B9D8221BD0 /* LoomTableTests.xctest */,
+				C8B398881B96469406E72A36 /* LoomTableUITests.xctest */,
+				A976E603C577D9BE10C8E8AB /* LoomTableWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		698F2E7BF45A11772BC0A132 /* decorators */ = {
+			isa = PBXGroup;
+			children = (
+				26AC015BBA8D833E431469AC /* ArcaneVisualDecorators.swift */,
+			);
+			path = decorators;
+			sourceTree = "<group>";
+		};
+		6D50823552820D048ADC28A4 /* sheets */ = {
+			isa = PBXGroup;
+			children = (
+				09E09F45C1C4B8F87626AE26 /* CharacterComparisonView.swift */,
+				AC22D551F630B1A73B15A504 /* CharacterFullSheetView.swift */,
+				9F782B997783333A19DE2EDF /* CharacterRestAndLevelUpSheets.swift */,
+			);
+			path = sheets;
+			sourceTree = "<group>";
+		};
+		77948B8DAC335CEDEF16E63D /* strategies */ = {
+			isa = PBXGroup;
+			children = (
+				A1A881BBDE1235D8F1835873 /* SensoryProfileStrategies.swift */,
+			);
+			path = strategies;
+			sourceTree = "<group>";
+		};
+		795C11DD17C1FEEF2ABA45C0 /* dice */ = {
+			isa = PBXGroup;
+			children = (
+				8612E0FE934BCEBB0D9C0BAD /* DiceExpressionParser.swift */,
+				D266EB50B5A1568620C584F7 /* DicePhysicsWorld.swift */,
+				ED0F9168AECD1C79D21BBB29 /* DiceProbabilityEngine.swift */,
+			);
+			path = dice;
+			sourceTree = "<group>";
+		};
+		7B24BE9B7937ACBFEA4A247D /* session */ = {
+			isa = PBXGroup;
+			children = (
+				C9429762C90B4E39637DEDC6 /* SessionAttendanceAndAgendaEngine.swift */,
+				CAD45C997BECEB3457F7E417 /* SessionPacingAndTemplateEngine.swift */,
+				D26220EAE9BE2E1FC286EA74 /* SessionRecapAggregatorEngine.swift */,
+				1A72EB27E56E77E7B659388D /* SessionTimingAndSceneEngine.swift */,
+				C5BD9E970E65C88510153B32 /* WidgetSnapshotProjectionEngine.swift */,
+			);
+			path = session;
+			sourceTree = "<group>";
+		};
+		7C0E8033B3AD352F0C22E523 /* LoomTableTests */ = {
+			isa = PBXGroup;
+			children = (
+				BC65126F1A21D523EE532183 /* AppIntentsAndQuickDiceTests.swift */,
+				0B80401D870F54FF7D090B3D /* CharacterWorkbenchEnginesTests.swift */,
+				538F5ACF0B06BDE3BB25BDFF /* CombatStateMachineAndDamageTests.swift */,
+				30B05194E13270F793FFA1B6 /* CommandStackAndEventBusTests.swift */,
+				772138177C7C2B4F0C065EFF /* ContentCatalogIntegrityTests.swift */,
+				7E32D0C0A92DD96ACA610FA9 /* DiceExpressionParserTests.swift */,
+				99977880A2DE60913BDE4521 /* DiceProbabilityAndPhysicsTests.swift */,
+				4DD171558600E88E14855187 /* DomainModelsAndStrategiesTests.swift */,
+				C53C354DD572EA8E5F272C75 /* QuestStateSearchCalendarTests.swift */,
+				6468D7544B12EB7C57FB6AD9 /* SensoryAndThemeTests.swift */,
+				B8B52F2D44E2D48DF9AF2AE9 /* SessionDeepIntegrationAndEdgeCasesTests.swift */,
+				C4E7161B5C15F201EE9A093E /* SessionPacingAndTemplatesTests.swift */,
+				76E2AA2708CC9293F3312BAF /* SessionRecapAndHandoutTests.swift */,
+				6B3494B11192AA8F9407128A /* SessionRuntimeTimingAndScenesTests.swift */,
+				976C5BE09A4CE326B56E0313 /* Step3CatalogAndPersistenceTests.swift */,
+				51A115BD4C11F2CAA9CCFA7E /* SwiftDataRepositoriesTests.swift */,
+				1A226E44EBA19E36C719D8CD /* WidgetMatrixEdgeCasesAndSerializationTests.swift */,
+				F4E669179C9CB3A1791218F1 /* WidgetSnapshotsAndLiveActivityTests.swift */,
+				9C64286C85D318E8F8B4FB86 /* WikiChroniclePersistenceAndCommandsTests.swift */,
+				16EEDA2AB128C3087393A610 /* WikiGraphAndLinksTests.swift */,
+			);
+			path = LoomTableTests;
+			sourceTree = "<group>";
+		};
+		7EF3D845700218E89D7F244C /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				7A742A88A8BCC4E00A5B9443 /* ArcaneAtlasShaders.metal */,
+			);
+			path = Shaders;
+			sourceTree = "<group>";
+		};
+		7F9F4CD8F73062E43D795D85 /* di */ = {
+			isa = PBXGroup;
+			children = (
+				036AE232CCFD71C2AB3FE2D3 /* AppContainer.swift */,
+			);
+			path = di;
+			sourceTree = "<group>";
+		};
+		816A642EEB10EDA5D533381A /* repositories */ = {
+			isa = PBXGroup;
+			children = (
+				905A929C698263D10CCDC016 /* InMemoryAtlasRepositories.swift */,
+				986DD472315572061D95834C /* SwiftDataCoreRepositories.swift */,
+				90CFBC17F2D0BAB143BB102D /* SwiftDataWikiAndChronicleRepositories.swift */,
+				62D3E4DE3C2EECB8ADDA11F8 /* SwiftDataWorldbuildingAndTabletopRepositories.swift */,
+			);
+			path = repositories;
+			sourceTree = "<group>";
+		};
+		818550B9F71C5E151CB4B1EC = {
+			isa = PBXGroup;
+			children = (
+				AFE1ACE6FBB51CEE0D886E8C /* LoomTable */,
+				198580490B3244D3C065ED13 /* LoomTableShared */,
+				7C0E8033B3AD352F0C22E523 /* LoomTableTests */,
+				A3B19256835583152A4FAA33 /* LoomTableUITests */,
+				1024388B8C0EC063058584F5 /* LoomTableWidgets */,
+				672435056D0F29E57F08F482 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8881C57E627698733DBFF650 /* workbench */ = {
+			isa = PBXGroup;
+			children = (
+				B05C4530DCE5A2F7BAE30719 /* BuilderAttributesAndSkillsStepView.swift */,
+				400534FF34A18100119467DB /* BuilderFeatsAndEquipmentStepView.swift */,
+				33CE6FDC241F6C5CC3EF0408 /* BuilderIdentityAndArchetypeStepView.swift */,
+				8DC2A3DEEFE1188F490C816E /* BuilderSpellsAndHeraldryStepView.swift */,
+				9EA27639AB962B6DA9538503 /* CharacterBuilderViewModel.swift */,
+				5EF9325CCA3A3A9E7A04685E /* CharacterBuilderWorkbenchView.swift */,
+			);
+			path = workbench;
+			sourceTree = "<group>";
+		};
+		8EB6664FFB87DBB6EBB26DA8 /* sessions */ = {
+			isa = PBXGroup;
+			children = (
+				974E7CDFE9018F57867D2728 /* SessionAgendaTemplateSheet.swift */,
+				4D4AF560BFD360518B6AC51C /* SessionConsoleView.swift */,
+				8AA094B37172F9532639FFB3 /* SessionConsoleViewModel.swift */,
+				B948FD63B339CDD17F138D9C /* SessionHandoutCustomizationPanels.swift */,
+				CED907B90B0EDB9F36D9054C /* SessionPlayerHandoutExportView.swift */,
+				D74EADD1D9B48EB473ABBD40 /* SessionRollAndTimelineDrawer.swift */,
+				7BCDA433ADD4792FADA5084E /* SessionViewModels.swift */,
+				07E6A402D088774B79F536FD /* SessionViews.swift */,
+				1671093C4FFABCAF9D697EF1 /* SessionWrapUpView.swift */,
+				C2B3596458203D51158068A8 /* SessionWrapUpViewModel.swift */,
+				D31A67E223899484B654CE18 /* WidgetCompanionConfigSheet.swift */,
+				C5508E8D948998F4748CA2B0 /* WidgetMatrixLiveGalleryView.swift */,
+			);
+			path = sessions;
+			sourceTree = "<group>";
+		};
+		931300987CE0B04EB38D97E9 /* dice */ = {
+			isa = PBXGroup;
+			children = (
+				154947031EF405638B636C3E /* DicePresetAndHistoryPanels.swift */,
+				71C2BB3ECEA1DAC764C6CAD8 /* DiceProbabilityPreviewPanel.swift */,
+				1367F3FEEA89C373A22C6439 /* DiceSessionAnalyticsCard.swift */,
+				6E7352D341E23463CC9362EB /* DiceWorkbenchView.swift */,
+				68EA7F7541D4BB3D077C38D7 /* DiceWorkbenchViewModel.swift */,
+			);
+			path = dice;
+			sourceTree = "<group>";
+		};
+		9B8C32C7305EC26A26B6DC33 /* tokens */ = {
+			isa = PBXGroup;
+			children = (
+				977F82C949B6938DAE2CACA1 /* ArcaneColorPalette.swift */,
+				C6438329B57BB9EF455E2412 /* ArcaneTypography.swift */,
+			);
+			path = tokens;
+			sourceTree = "<group>";
+		};
+		9F3E3A0087301D984431FC32 /* strategies */ = {
+			isa = PBXGroup;
+			children = (
+				43161166341E30A36D79F797 /* CatalogSortStrategy.swift */,
+				C564203F98485C741464B82F /* IRulesetStrategy.swift */,
+			);
+			path = strategies;
+			sourceTree = "<group>";
+		};
+		A3B19256835583152A4FAA33 /* LoomTableUITests */ = {
+			isa = PBXGroup;
+			children = (
+				8B662C128E73E5496CC9BA09 /* LoomTableFlowUITests.swift */,
+			);
+			path = LoomTableUITests;
+			sourceTree = "<group>";
+		};
+		AC515DB89084C55F7CA7167C /* onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				626B066CDEFA72B61111FD59 /* OnboardingFlowView.swift */,
+				6BBCB56EAD7E4A12071DA4F2 /* OnboardingViewModel.swift */,
+			);
+			path = onboarding;
+			sourceTree = "<group>";
+		};
+		AFE1ACE6FBB51CEE0D886E8C /* LoomTable */ = {
+			isa = PBXGroup;
+			children = (
+				E40A332EC803A9A542DCACCD /* core */,
+				55FAF980E1B7B1DBE17A8067 /* design_system */,
+				601DAACA427ABF63DF3F6A77 /* features */,
+				58D71D25DAC9236887BBBEE1 /* Resources */,
+				4C974368A580241A3F2FA8B2 /* sensory_engine */,
+				BA6CD4EBA03E95C99CF01F06 /* LoomTableApp.swift */,
+			);
+			path = LoomTable;
+			sourceTree = "<group>";
+		};
+		B2FD1908A6CC95BB341A5A22 /* services */ = {
+			isa = PBXGroup;
+			children = (
+				BF88D3DFFF034436E1C014BF /* combat */,
+				795C11DD17C1FEEF2ABA45C0 /* dice */,
+				7B24BE9B7937ACBFEA4A247D /* session */,
+				C7CA8C964DF7C15CF675E31E /* wiki */,
+				AE33898614BC3A2F60FD53E7 /* AttributeGenerationStrategy.swift */,
+				4CCCFCD4714CE31C5CB51B1B /* CharacterCombatCalculator.swift */,
+				DA39CA5967C6E7A48AAA57BE /* CharacterProgressionEngine.swift */,
+				512FACFBDDE77F72B2DFADB8 /* CharacterSheetComparisonService.swift */,
+				749E1B80758B6B8B4BCDAB17 /* RestAndVitalityEngine.swift */,
+				9ED64B5CCDE9E5552EBD8D95 /* SpellcastingEngine.swift */,
+			);
+			path = services;
+			sourceTree = "<group>";
+		};
+		BCB1B77B33863D3D6CF4FA0A /* services */ = {
+			isa = PBXGroup;
+			children = (
+				D81D4BD02045D85F10FF85CD /* live */,
+			);
+			path = services;
+			sourceTree = "<group>";
+		};
+		BD18512935EC994453662C4D /* routing */ = {
+			isa = PBXGroup;
+			children = (
+				5E72F9D42469BE34F92BD1F8 /* AppRouter.swift */,
+				5B37B35F4FDCFC0D25E0FF23 /* ModuleRegistry.swift */,
+			);
+			path = routing;
+			sourceTree = "<group>";
+		};
+		BF88D3DFFF034436E1C014BF /* combat */ = {
+			isa = PBXGroup;
+			children = (
+				7B021523D9CA70A3174C8AD2 /* CombatDamageResolutionEngine.swift */,
+				1235F6D7DF10D52829EE9043 /* CombatEncounterStateMachine.swift */,
+				133A5B7A86133D6086A510C3 /* CombatTurnAndConditionEngine.swift */,
+			);
+			path = combat;
+			sourceTree = "<group>";
+		};
+		C2AC1C893DA1937D84125933 /* models */ = {
+			isa = PBXGroup;
+			children = (
+				8094F8826B184536F2969AA5 /* Campaign.swift */,
+				02AA791334402D308A84727D /* Character.swift */,
+				BC501A4462AAE19922246271 /* CharacterSheetModels.swift */,
+				CD2B93B55A7D3C291965C0D8 /* ChronicleAndCalendarModels.swift */,
+				268CD98FA2F9BAD6E6A00D8F /* CombatEncounter.swift */,
+				12B30962256A749E7102FADE /* DiceRoll.swift */,
+				D79D647C87DA6F52481C04ED /* DomainEnums.swift */,
+				A08EA9210DBD528050D5E66A /* DomainValidator.swift */,
+				D4CA9FBFA39782565431413E /* Faction.swift */,
+				1C3FE8403A790488864923D7 /* GMPrepAndSearchModels.swift */,
+				F44EAA2AD2C6D4B8FC357823 /* Item.swift */,
+				08660DC118FB011CCE166F39 /* Location.swift */,
+				F9C9C16D2409FAAA3BCB45BE /* NPC.swift */,
+				9E05FA53BFABC3D115558BFF /* Quest.swift */,
+				3ED7245EFCB5CCAE1D8FA716 /* SessionLog.swift */,
+				392C587425BED4F26531C519 /* SessionRuntimeModels.swift */,
+				D46FB86930BB1C1570696C4B /* TabletopEngineModels.swift */,
+				3CEB863CE34391D8C04C1077 /* ValueObjects.swift */,
+				EA943892B1E66799A5773F1F /* WikiDeepModels.swift */,
+			);
+			path = models;
+			sourceTree = "<group>";
+		};
+		C7CA8C964DF7C15CF675E31E /* wiki */ = {
+			isa = PBXGroup;
+			children = (
+				C01CC0BE2FA4E99B0DA1D575 /* AtlasGlobalSearchEngine.swift */,
+				5402F2252221A547F3A5933E /* CampaignCalendarEngine.swift */,
+				AAEF035B43DAD88CE5C879C7 /* ChronicleAutoExtractEngine.swift */,
+				D22A1B87B252B08F08FD1F56 /* ConstellationGraphEngine.swift */,
+				22AC858B34F19AA567E328D6 /* GMPrepAndHookEngine.swift */,
+				AF38DE813625678485D5B44E /* WikiCrossModuleBridgeService.swift */,
+				97C486BE16E0654D638CF79D /* WikiLinkParserAndIndexEngine.swift */,
+			);
+			path = wiki;
+			sourceTree = "<group>";
+		};
+		C9436D93179A314117E6E283 /* observers */ = {
+			isa = PBXGroup;
+			children = (
+				D08C2CC6754CB15ABEA35321 /* SensoryDomainEventObserver.swift */,
+			);
+			path = observers;
+			sourceTree = "<group>";
+		};
+		D091E492129EABE9606EF5E9 /* protocols */ = {
+			isa = PBXGroup;
+			children = (
+				D139EF9E8E7A968DEC552E38 /* SensoryProtocols.swift */,
+			);
+			path = protocols;
+			sourceTree = "<group>";
+		};
+		D81D4BD02045D85F10FF85CD /* live */ = {
+			isa = PBXGroup;
+			children = (
+				9F3CFF843F1E0826C443A499 /* LiveActivitySessionManager.swift */,
+			);
+			path = live;
+			sourceTree = "<group>";
+		};
+		DC53C78AE4DA6ADAE078280F /* mappers */ = {
+			isa = PBXGroup;
+			children = (
+				9F4FC83738E14A52816A69EE /* AtlasRecordMappers.swift */,
+				485F2F8E6FA4DF4E52E39F4E /* PersistenceJSONCodec.swift */,
+			);
+			path = mappers;
+			sourceTree = "<group>";
+		};
+		E09F18CABD037BE2C52B5E34 /* campaigns */ = {
+			isa = PBXGroup;
+			children = (
+				9B0490B141F1C822F8EEECB0 /* CampaignDetailView.swift */,
+				1096A40235540031E6040B67 /* CampaignEditorSheet.swift */,
+				16727BFC0EDD649AFA6CDF5B /* CampaignListView.swift */,
+				9B2AA0FF87C888599EE09509 /* CampaignRosterImportSheet.swift */,
+				EE08DA381FB760452249D9FE /* CampaignViewModels.swift */,
+			);
+			path = campaigns;
+			sourceTree = "<group>";
+		};
+		E40A332EC803A9A542DCACCD /* core */ = {
+			isa = PBXGroup;
+			children = (
+				1CF347568C2AA59705DA3F86 /* commands */,
+				5B574EE7A139638E2B3336BB /* content */,
+				7F9F4CD8F73062E43D795D85 /* di */,
+				2D1A79636151F24C0D06740A /* domain */,
+				2EFFBC51D48CD0EB5F3AFC3B /* events */,
+				1F024F5A5A93A8869901EA0F /* intents */,
+				384CBB72F599BCE43C8F06B5 /* persistence */,
+				BD18512935EC994453662C4D /* routing */,
+				30D7D7F89527AE9028122CD6 /* seed */,
+				BCB1B77B33863D3D6CF4FA0A /* services */,
+			);
+			path = core;
+			sourceTree = "<group>";
+		};
+		E8553BB0B8326E9549015696 /* factory */ = {
+			isa = PBXGroup;
+			children = (
+				9FD34E9E9A4E8FA3008D79FD /* BattleParchmentThemeFactory.swift */,
+				51EF862EC51FC9BE02F8BEAA /* IArcaneThemeFactory.swift */,
+			);
+			path = factory;
+			sourceTree = "<group>";
+		};
+		EFC602323756A0C9BCD4EF7B /* repositories */ = {
+			isa = PBXGroup;
+			children = (
+				97ADD8CA4B511A54D8F5AD7D /* AtlasRepositoryProtocols.swift */,
+			);
+			path = repositories;
+			sourceTree = "<group>";
+		};
+		FACBA82A632BBAB168656514 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5C6371B8D78C4EBE6CD50CB7 /* Info.plist */,
+				71996F95F46355D643AA8713 /* LoomTableWidgets.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0281A685B52587DEEE638AE2 /* LoomTableTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 502B93EC8670435167AB46CC /* Build configuration list for PBXNativeTarget "LoomTableTests" */;
+			buildPhases = (
+				5D89AD1A6A0B7F21AC28D769 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25E5216228FCEC7108D10374 /* PBXTargetDependency */,
+			);
+			name = LoomTableTests;
+			packageProductDependencies = (
+			);
+			productName = LoomTableTests;
+			productReference = 83570349473642B9D8221BD0 /* LoomTableTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6B39375ED4DDB0F39478A2E6 /* LoomTableWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 165E56F89BB14660663583E9 /* Build configuration list for PBXNativeTarget "LoomTableWidgets" */;
+			buildPhases = (
+				8678F08344FFE7816EC31275 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LoomTableWidgets;
+			packageProductDependencies = (
+			);
+			productName = LoomTableWidgets;
+			productReference = A976E603C577D9BE10C8E8AB /* LoomTableWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7CB3417EF12E5B55378618A5 /* LoomTable */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 40C1DC10B1C69B5A49F2F0C7 /* Build configuration list for PBXNativeTarget "LoomTable" */;
+			buildPhases = (
+				72072627563D7642951B11B2 /* Sources */,
+				7B92642696FA2D3DA5DFBF03 /* Resources */,
+				ECB6B1B8264B30D4C0C439EC /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AB0DC692AD06E75DD89A7060 /* PBXTargetDependency */,
+			);
+			name = LoomTable;
+			packageProductDependencies = (
+			);
+			productName = LoomTable;
+			productReference = 45E8DF5A2AF45CCE4CE02565 /* LoomTable.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FBF2C22A4F457128054C807B /* LoomTableUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E2B13456ACBC4BD13FC1D7C6 /* Build configuration list for PBXNativeTarget "LoomTableUITests" */;
+			buildPhases = (
+				08AB7C194E5A6393C9C7BEC9 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				33E98460641E4C111E417EA7 /* PBXTargetDependency */,
+			);
+			name = LoomTableUITests;
+			packageProductDependencies = (
+			);
+			productName = LoomTableUITests;
+			productReference = C8B398881B96469406E72A36 /* LoomTableUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3714EC78BA570D72D4026511 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FBF2C22A4F457128054C807B = {
+						TestTargetID = 7CB3417EF12E5B55378618A5;
+					};
+				};
+			};
+			buildConfigurationList = 23558EF60BF9FF353865874E /* Build configuration list for PBXProject "LoomTable" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 818550B9F71C5E151CB4B1EC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 672435056D0F29E57F08F482 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7CB3417EF12E5B55378618A5 /* LoomTable */,
+				0281A685B52587DEEE638AE2 /* LoomTableTests */,
+				FBF2C22A4F457128054C807B /* LoomTableUITests */,
+				6B39375ED4DDB0F39478A2E6 /* LoomTableWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7B92642696FA2D3DA5DFBF03 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25BED9F604FF051BA84C06E3 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		08AB7C194E5A6393C9C7BEC9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F2530463C36ACEBE52551EC7 /* LoomTableFlowUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5D89AD1A6A0B7F21AC28D769 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1EC17343B825487DD5E664C4 /* AppIntentsAndQuickDiceTests.swift in Sources */,
+				E18E0CD39A2314BB856A2839 /* CharacterWorkbenchEnginesTests.swift in Sources */,
+				E5F2114300858A9C35FCCF68 /* CombatStateMachineAndDamageTests.swift in Sources */,
+				2ECC7B42014ABE7D7B7BE47C /* CommandStackAndEventBusTests.swift in Sources */,
+				32FF687F3E076E7A8677B3BC /* ContentCatalogIntegrityTests.swift in Sources */,
+				31CD2EEB48C61E8BAE4D41E3 /* DiceExpressionParserTests.swift in Sources */,
+				C237061261FCBB577F82C92A /* DiceProbabilityAndPhysicsTests.swift in Sources */,
+				28E62C8265A9F3614A1FF3D3 /* DomainModelsAndStrategiesTests.swift in Sources */,
+				579EC51D4A8ABD270D1C3CDB /* QuestStateSearchCalendarTests.swift in Sources */,
+				1EA24D5E7D2EF0574B0A5EAE /* SensoryAndThemeTests.swift in Sources */,
+				23B08A4BAB3AA40AA79BD58B /* SessionDeepIntegrationAndEdgeCasesTests.swift in Sources */,
+				14972D2DF7B6BA53344F8388 /* SessionPacingAndTemplatesTests.swift in Sources */,
+				11FC5BD4C6637C9B27442EA5 /* SessionRecapAndHandoutTests.swift in Sources */,
+				AACC0D3E223DBC6EDD516253 /* SessionRuntimeTimingAndScenesTests.swift in Sources */,
+				A4A4CE130D6E0D291AAA03D1 /* Step3CatalogAndPersistenceTests.swift in Sources */,
+				4ACB0F68F6F6C68D3AA334D5 /* SwiftDataRepositoriesTests.swift in Sources */,
+				04F7636FBFEAD8AA962ADB66 /* WidgetMatrixEdgeCasesAndSerializationTests.swift in Sources */,
+				5072181C25286E841109E423 /* WidgetSnapshotsAndLiveActivityTests.swift in Sources */,
+				99246C854376CDAD21F82AD4 /* WikiChroniclePersistenceAndCommandsTests.swift in Sources */,
+				EC3A0D1995214A81FE384B52 /* WikiGraphAndLinksTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		72072627563D7642951B11B2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EFF4093A6F5448C08AA8AEAF /* AncestryAndBackgroundCatalog.swift in Sources */,
+				0F3F4D77F5C7CF3AABA15385 /* AppContainer.swift in Sources */,
+				41389287D450A8F6628042B3 /* AppRouter.swift in Sources */,
+				E9B78D44E9454EA6853DC743 /* ArcaneAtlasShaders.metal in Sources */,
+				3975D263CE76B7E40614B616 /* ArcaneButtonsAndCards.swift in Sources */,
+				A77E4A67E4476207893BD55E /* ArcaneColorPalette.swift in Sources */,
+				053ACDBE08624FBB8B10917D /* ArcaneDataAndChromeComponents.swift in Sources */,
+				4255BE61784848ADA4DE4EC4 /* ArcaneInputsAndSelectors.swift in Sources */,
+				19991DBD959E61E0AF83C9E2 /* ArcaneTypography.swift in Sources */,
+				D0A6DE5B83FD8CFAF503BEAC /* ArcaneVisualDecorators.swift in Sources */,
+				1FB9E7742538ED5FA5A9F4D2 /* ArcaneWidgetDesignTokens.swift in Sources */,
+				818350AA461BAEDC9681FFE1 /* ArcaneWorkbenchComponents.swift in Sources */,
+				64BDD27F587F60DD89F53252 /* ArchetypeCatalogModels.swift in Sources */,
+				29CBC24D98B35A5940851826 /* ArchetypeCatalogPartA.swift in Sources */,
+				1EE59488D95456F31CF95925 /* ArchetypeCatalogPartB.swift in Sources */,
+				1B08E2C9A01A9A6E9575A935 /* ArchetypeCatalogPartC.swift in Sources */,
+				CC50944FEDC45F8D1BAD5895 /* AtlasDomainCommands.swift in Sources */,
+				0CDF88E1392EE96FA69C75A6 /* AtlasGlobalSearchEngine.swift in Sources */,
+				DA612BA0B99157D74BE34322 /* AtlasGlobalSearchView.swift in Sources */,
+				06168DF12CECBE7D1C578D9A /* AtlasGlobalSearchViewModel.swift in Sources */,
+				C01484CAB4781D52DE89797F /* AtlasRecordMappers.swift in Sources */,
+				CF1A70EA59EFA14F4F30EE30 /* AtlasRepositoryProtocols.swift in Sources */,
+				8B33D7DD853FCE947B9DABE6 /* AtlasSwiftDataModels.swift in Sources */,
+				632ED424FA465E36B6711E5D /* AttributeGenerationStrategy.swift in Sources */,
+				04DECD9CBA7C733545D06FC2 /* BattleParchmentThemeFactory.swift in Sources */,
+				CB996BD8F29D779B3CACD5BD /* BestiaryCatalog.swift in Sources */,
+				46FEC7EFF06E1E0622CA82CD /* BestiaryCatalogModels.swift in Sources */,
+				25DDF17F6B1A851A8A68266D /* BestiaryCatalogPartA.swift in Sources */,
+				65754CC729126FBA4648FD8F /* BestiaryCatalogPartB.swift in Sources */,
+				77D013786B89F65A8D685F9D /* BestiaryCatalogPartC.swift in Sources */,
+				553EB793C71A42A786AFA852 /* BrassSessionChronometerCanvas.swift in Sources */,
+				835F58B9DFEB42DAC93E9C1A /* BuilderAttributesAndSkillsStepView.swift in Sources */,
+				29A9E9A0432BA5DDAC208E72 /* BuilderFeatsAndEquipmentStepView.swift in Sources */,
+				B2BED6A4ADBF2A423AFDCCB7 /* BuilderIdentityAndArchetypeStepView.swift in Sources */,
+				C63D3A09B548E2F09A43A492 /* BuilderSpellsAndHeraldryStepView.swift in Sources */,
+				DC7DA5036CB57184B09995FB /* Campaign.swift in Sources */,
+				41A609E98AA6FC5633ECBFEF /* CampaignCalendarEditorSheet.swift in Sources */,
+				F3F75B9C9EF08D557C264D0C /* CampaignCalendarEngine.swift in Sources */,
+				CB4886B59A11E7A2AAAA15A9 /* CampaignDetailView.swift in Sources */,
+				BD78DF316DD7F58B079A2867 /* CampaignEditorSheet.swift in Sources */,
+				3BD3B2DDF5945A3A268805C5 /* CampaignLifecycleState.swift in Sources */,
+				237E8FF17F583A1EA31C927E /* CampaignListView.swift in Sources */,
+				E30B0E21FB946D993A62C965 /* CampaignRosterImportSheet.swift in Sources */,
+				AB62983EDDB2C2E7375F3FE0 /* CampaignViewModels.swift in Sources */,
+				592640C84C4B11CAAEE8DD76 /* CatalogSortStrategy.swift in Sources */,
+				C1A954A65B35C8239DD55634 /* Character.swift in Sources */,
+				9C00B4B058E83B1758D008F8 /* CharacterArchetypeTemplates.swift in Sources */,
+				2BC1F49ACA8E54DD894202F0 /* CharacterBuilderViewModel.swift in Sources */,
+				80E622E8F64EE394841AE27F /* CharacterBuilderWorkbenchView.swift in Sources */,
+				A760F6F1ABAC955FBCE67948 /* CharacterCombatCalculator.swift in Sources */,
+				86C2DE6F9D5AAB68426B0517 /* CharacterComparisonView.swift in Sources */,
+				E3ED9FA952B27AF08843308C /* CharacterDetailSubpanels.swift in Sources */,
+				DDBAB09C60D0392FD4864CA0 /* CharacterDetailView.swift in Sources */,
+				061414303813324E67FA75E2 /* CharacterEditorSheet.swift in Sources */,
+				675771D31A35AAA8B0E59F06 /* CharacterFullSheetView.swift in Sources */,
+				40330CB15F4C6E6140245D3D /* CharacterProgressionEngine.swift in Sources */,
+				6191EE1A5BF8AE473F141E2D /* CharacterRestAndLevelUpSheets.swift in Sources */,
+				E967AC0E77E463104A0E7AFB /* CharacterSheetComparisonService.swift in Sources */,
+				750ECD67C006381B164FF990 /* CharacterSheetModels.swift in Sources */,
+				7C0A7127BCCF52822A8C6D44 /* CharacterVaultView.swift in Sources */,
+				6DA31EB51C54646AE1AC9345 /* CharacterViewModels.swift in Sources */,
+				7187D6375F7B1050F254A787 /* CharacterWorkbenchCommands.swift in Sources */,
+				386D3134AE461A213F4BBD5D /* ChronicleAndCalendarModels.swift in Sources */,
+				E656549B9E63B60E6FD24E01 /* ChronicleAutoExtractEngine.swift in Sources */,
+				59BD5DC1409B7B575524568E /* ChronicleEventEditorAndRecapSheets.swift in Sources */,
+				E65162C358F45F315C38F1B8 /* ChronicleTimelineCanvas.swift in Sources */,
+				E54C2DF3A49CF156424B1FE4 /* ChronicleTimelineView.swift in Sources */,
+				205AB5C53CFDF5B673B483DB /* ChronicleTimelineViewModel.swift in Sources */,
+				C9DA437BD000B7209DCD649F /* CombatBestiaryAndSetupSheets.swift in Sources */,
+				C895908A5BA4CA3704C7AF7E /* CombatCreatureActionBar.swift in Sources */,
+				6380D20E5741A0AB43F734D6 /* CombatDamageAndConditionSheets.swift in Sources */,
+				6CD40076E258BFD305CBA15D /* CombatDamageResolutionEngine.swift in Sources */,
+				0946F19BC61C43C1DF9ECC6C /* CombatDisplayModesView.swift in Sources */,
+				E4FC77A2521A8F0E37CBF0C8 /* CombatEncounter.swift in Sources */,
+				84911482626CC7407CB8229A /* CombatEncounterListView.swift in Sources */,
+				7696144D1A7D180A40355865 /* CombatEncounterStateMachine.swift in Sources */,
+				BAE7DA534DEA3AF8CE9EAF4B /* CombatTrackerCommandView.swift in Sources */,
+				F5F92EDAD33FF8392CA1F7B1 /* CombatTrackerViewModel.swift in Sources */,
+				A594C1575A158773C1A8B691 /* CombatTurnAndConditionEngine.swift in Sources */,
+				F9A538EC46DAA99A59A38EEC /* CommandHistoryManager.swift in Sources */,
+				B6AFDEC25E1E77569C3747A9 /* ConstellationGraphCanvas.swift in Sources */,
+				681D673AB7ACEBE1BD292512 /* ConstellationGraphEngine.swift in Sources */,
+				4C4FC4D382C55E06FB428A39 /* ConstellationGraphView.swift in Sources */,
+				90CE124F327B6E0CFF143F65 /* ConstellationGraphViewModel.swift in Sources */,
+				105A03ADDFD50720E18783C7 /* CoreHapticsAndAudioEngines.swift in Sources */,
+				BDF60B35281F4157F8B49078 /* DeepLinkContract.swift in Sources */,
+				6ADADD72188520E2BC6E24E5 /* DeskOverviewView.swift in Sources */,
+				7C52D1BC79BC734ED58B5F1A /* DiceAndCombatCommands.swift in Sources */,
+				387A6388FD42F475614FFA71 /* DiceExpressionParser.swift in Sources */,
+				745B7E0903991FEB2D61E92A /* DicePhysicsWorld.swift in Sources */,
+				C15E087BC2C7FB77970F1459 /* DicePresetAndHistoryPanels.swift in Sources */,
+				CB40E39F79CE8B41AF63A7CB /* DicePresetCatalog.swift in Sources */,
+				543A3C53547341FAD74A00C7 /* DiceProbabilityChartCanvas.swift in Sources */,
+				4263805D74A1BA43BA5D995A /* DiceProbabilityEngine.swift in Sources */,
+				6F86F30BB7B73E130EAED12E /* DiceProbabilityPreviewPanel.swift in Sources */,
+				EEE05D389BE38C1405512CAB /* DiceRoll.swift in Sources */,
+				404B7C6C931033A99BABBA76 /* DiceSessionAnalyticsCard.swift in Sources */,
+				B0FE0234E70B53D66A347F9A /* DiceSigilAndSealCanvases.swift in Sources */,
+				1249C57B56FB04DA9D2D226A /* DiceWorkbenchView.swift in Sources */,
+				0CA020888BF28CE9B5297B16 /* DiceWorkbenchViewModel.swift in Sources */,
+				D3B20D1278302567DAF48916 /* DomainEnums.swift in Sources */,
+				C3BBE905F51AEFCA38925895 /* DomainEventBus.swift in Sources */,
+				1D5FD89C0409BF93F3CC1EFE /* DomainValidator.swift in Sources */,
+				7890BC436ECEC4AC97953371 /* EquipmentCatalogModels.swift in Sources */,
+				001B152C132AF6756ACD4AB2 /* EquipmentGearAndRelicsCatalog.swift in Sources */,
+				F85D6CA261AE80BCF596DB74 /* EquipmentMagicAndRelicsCatalog.swift in Sources */,
+				BDF0EF0FFFF0EC5AB332B75A /* EquipmentWeaponsAndArmorCatalog.swift in Sources */,
+				85170509DA609E15F7C67DDB /* Faction.swift in Sources */,
+				FAB79F46E5440114D8865DA1 /* FeatCatalog.swift in Sources */,
+				945BFC7D4663DC23F49343A1 /* GMPrepAndHookEngine.swift in Sources */,
+				E295AA2F9F3856154797C957 /* GMPrepAndSearchModels.swift in Sources */,
+				7A34658764F766A02B337161 /* GMPrepStudioView.swift in Sources */,
+				F0E7420D21F27CBAD74290CA /* GMPrepStudioViewModel.swift in Sources */,
+				53829008BDE1E9858E8461F9 /* IArcaneThemeFactory.swift in Sources */,
+				DB111F015EF70451BAE83149 /* IRulesetStrategy.swift in Sources */,
+				BA80985C5678A6B666E90205 /* InMemoryAtlasRepositories.swift in Sources */,
+				75C35758BEE18CDCF6AB3B3E /* Item.swift in Sources */,
+				D5B00E7333AC913FB5080E2E /* LiveActivitySessionManager.swift in Sources */,
+				6B7849DC6B4E63D80BA4504A /* Location.swift in Sources */,
+				304AA6D12B5D48CB0D3F2A29 /* LoomTableActivityAttributes.swift in Sources */,
+				3B7145F683D3D881F4219406 /* LoomTableApp.swift in Sources */,
+				A5D2545FA967AE77C9AADA11 /* LoomTableAppIntents.swift in Sources */,
+				A8D3AA4FACEB7E7F0C9458B9 /* LoomTableAppShortcutsProvider.swift in Sources */,
+				4D41AA20D3B83DD132209CB7 /* MainShellView.swift in Sources */,
+				E075AD25D976B4E1B22E19F4 /* ModuleRegistry.swift in Sources */,
+				202016C2D3E32B0BC7085505 /* NPC.swift in Sources */,
+				432BA14A539E5DAC81A4E02A /* NameAndHeraldryCatalog.swift in Sources */,
+				047F74449F10E6038264BF03 /* OnboardingFlowView.swift in Sources */,
+				EAD8FAB5BE0D6527BAE39AF7 /* OnboardingState.swift in Sources */,
+				803550C8685B1BD7F022E61F /* OnboardingViewModel.swift in Sources */,
+				11626B234F46C09FA162A22B /* OriginalConditionCatalog.swift in Sources */,
+				EE4F6ECD6C97E3ED179AB501 /* OriginalHookTableCatalog.swift in Sources */,
+				19626505D1E44071A04B729E /* OriginalSampleAtlasFactory.swift in Sources */,
+				89ECD471355504E94A7AC95D /* OriginalSampleLoreExpansionCatalog.swift in Sources */,
+				92A1C0A423735861ACAC55C6 /* PersistenceJSONCodec.swift in Sources */,
+				8E14576AD5D3689A9463BCED /* PhysicsDiceArenaCanvas.swift in Sources */,
+				FD319BF9C03D6D1569AE9B70 /* ProceduralHeraldryCanvas.swift in Sources */,
+				9664C6D925C6F06053EC6EB4 /* Quest.swift in Sources */,
+				0A6DBCD42FBBADB04F2F026C /* QuestLifecycleStateMachine.swift in Sources */,
+				FD27AA66738CA5A086B9BF51 /* RestAndVitalityEngine.swift in Sources */,
+				2B59F467E7BFCF10037ECA1B /* SensoryDomainEventObserver.swift in Sources */,
+				63C3336A3DFB72105C6A8AFF /* SensoryProfileStrategies.swift in Sources */,
+				304E77B7F8DA49D5A88BF18C /* SensoryProtocols.swift in Sources */,
+				88D31012E8377C75CA349F89 /* SessionAgendaTemplateSheet.swift in Sources */,
+				D8735ABF6CF6A1E38CFB4056 /* SessionAttendanceAndAgendaEngine.swift in Sources */,
+				B8C026372084B7B70C3BE298 /* SessionConsoleView.swift in Sources */,
+				105FFBAFAB3075C265999AA1 /* SessionConsoleViewModel.swift in Sources */,
+				FE460B5C52FBC2E5BC7F651A /* SessionHandoutCustomizationPanels.swift in Sources */,
+				3CBD8D99FC22D9F6F0820F28 /* SessionLifecycleState.swift in Sources */,
+				E1B7B1AABA0D7F3B3F1DCA53 /* SessionLog.swift in Sources */,
+				48F59F00ABF26A0C7CFB9B3F /* SessionPacingAndTemplateEngine.swift in Sources */,
+				2D6F6911FA79D3CB4446C5DD /* SessionPlayerHandoutExportView.swift in Sources */,
+				43AE484AC73ED814FE0AC45D /* SessionRecapAggregatorEngine.swift in Sources */,
+				FE11DA236BADA34576F1B368 /* SessionRollAndTimelineDrawer.swift in Sources */,
+				3B9C8062C6226FA89E4A147A /* SessionRuntimeCommands.swift in Sources */,
+				5A898ED73573DB1C7696F086 /* SessionRuntimeModels.swift in Sources */,
+				FE5DDB253091CFF75A9343EA /* SessionRuntimeStateMachine.swift in Sources */,
+				D29A292F00C6E0B97541E224 /* SessionTimingAndSceneEngine.swift in Sources */,
+				CAB83CE1810487C2B3D36CAC /* SessionViewModels.swift in Sources */,
+				B440659B483DF69B1DA14151 /* SessionViews.swift in Sources */,
+				7BF9E8635839BC4DBCA77E0F /* SessionWrapUpView.swift in Sources */,
+				5392DD000C0287E248A07842 /* SessionWrapUpViewModel.swift in Sources */,
+				57670CEEB829468468C3EFBF /* SharedAtlasGroupStorage.swift in Sources */,
+				AA824ACD713BE646A2E5BEF9 /* SharedDiceQuickEvaluator.swift in Sources */,
+				EF784529F963304930C9662D /* SpellCatalogExpanded.swift in Sources */,
+				B6DFBF88CE2A055C56A19959 /* SpellCatalogHighCircles.swift in Sources */,
+				682F02691A199C1D3966E7A3 /* SpellCatalogLowCircles.swift in Sources */,
+				C37C034E6141D021B7E96542 /* SpellCatalogModels.swift in Sources */,
+				6BAE914E048E94264263D769 /* SpellcastingEngine.swift in Sources */,
+				60D57E0E1217A535991391D5 /* StarMapAndContourCanvases.swift in Sources */,
+				D69151438E0BF8FE9B4AFDED /* SwiftDataCoreRepositories.swift in Sources */,
+				6885E3FE3286CDAE664E84F4 /* SwiftDataWikiAndChronicleRepositories.swift in Sources */,
+				818AFBDE7A6F11FB696DFCF4 /* SwiftDataWorldbuildingAndTabletopRepositories.swift in Sources */,
+				AF454A9AF520A51BDEE553B7 /* TabletopEngineModels.swift in Sources */,
+				E735A1E8E07A50B06B4016EA /* ValueObjects.swift in Sources */,
+				AD1B91B8D616B5C8E07BB901 /* WidgetCompanionConfigSheet.swift in Sources */,
+				22FE281F5EACC8BC0AD272D5 /* WidgetInteractiveIntents.swift in Sources */,
+				9F9A213FB662DC7539F393CC /* WidgetMatrixLiveGalleryView.swift in Sources */,
+				378ADC2B6D4A572438FAC4CF /* WidgetSnapshotModels.swift in Sources */,
+				B5794B12A83B7F3A33F7FB7F /* WidgetSnapshotProjectionEngine.swift in Sources */,
+				A32D79AA3171F984DBE8F5A8 /* WidgetVisualComponents.swift in Sources */,
+				BCAA1BBAC45D3A763A35E3DF /* WikiAndChronicleCommands.swift in Sources */,
+				4CF20C6510D2A5AAC4F016A6 /* WikiBidirectionalLinksPanel.swift in Sources */,
+				D6F3177D3F7221D53333AF73 /* WikiCrossModuleBridgeService.swift in Sources */,
+				48F7897304C5CDBC7B25151B /* WikiDeepModels.swift in Sources */,
+				182690926EC08784088AD959 /* WikiFactionDetailAndEditorViews.swift in Sources */,
+				1909BC7AA3187F49295FFF7F /* WikiHubView.swift in Sources */,
+				8E9E1A720F10F133B2BFF2E8 /* WikiHubViewModel.swift in Sources */,
+				E2CCFDB4C48137A820F099F2 /* WikiItemDetailAndEditorViews.swift in Sources */,
+				FC260A0188555CB135B9CB3A /* WikiLinkParserAndIndexEngine.swift in Sources */,
+				E87770C799CD88C3927EDA91 /* WikiLinkTextEditor.swift in Sources */,
+				32DCA8C3670C63DBCFC5661F /* WikiLocationDetailAndEditorViews.swift in Sources */,
+				4E631AC115E04CA0BFE65848 /* WikiNPCDetailAndEditorViews.swift in Sources */,
+				06FFCEE9150EB35F1ED039C2 /* WikiParchmentExportView.swift in Sources */,
+				8BA854FBF022ADC2844D3089 /* WikiQuestDetailAndEditorViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8678F08344FFE7816EC31275 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5B32A2FC179FE939B5FB56B6 /* ArcaneWidgetDesignTokens.swift in Sources */,
+				BC235DCE4ED95C7419A866C9 /* CampaignPulseWidget.swift in Sources */,
+				B8AE2C31629DB081334EED9A /* CharacterGlanceWidget.swift in Sources */,
+				E1720F2ED48C144ED3B73ADE /* DeepLinkContract.swift in Sources */,
+				236AFA8EA040A005CE8F2546 /* FateDiceWidget.swift in Sources */,
+				74BA34AACE9B3652B65E59A8 /* LoomTableActivityAttributes.swift in Sources */,
+				C0C0E6593DDC1F436AF696CF /* LoomTableSessionLiveActivity.swift in Sources */,
+				E13D7FEEE3047AA995B745AC /* LoomTableWidgetsBundle.swift in Sources */,
+				858799AD1940C4749D2F28A7 /* NextGatheringWidget.swift in Sources */,
+				A2986380098C9225C170E5EB /* SharedAtlasGroupStorage.swift in Sources */,
+				BAD18F462CF3BC1035D96DC2 /* SharedDiceQuickEvaluator.swift in Sources */,
+				A864CB1476ECAC511B537AA4 /* WidgetInteractiveIntents.swift in Sources */,
+				F60A1DF627947B3FCC63262C /* WidgetSnapshotModels.swift in Sources */,
+				DA5D042B683F2525434809B7 /* WidgetVisualComponents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		25E5216228FCEC7108D10374 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CB3417EF12E5B55378618A5 /* LoomTable */;
+			targetProxy = 0C82686D9CBF9E31C03BB60D /* PBXContainerItemProxy */;
+		};
+		33E98460641E4C111E417EA7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7CB3417EF12E5B55378618A5 /* LoomTable */;
+			targetProxy = F50276363BF7152E5471C3C3 /* PBXContainerItemProxy */;
+		};
+		AB0DC692AD06E75DD89A7060 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6B39375ED4DDB0F39478A2E6 /* LoomTableWidgets */;
+			targetProxy = A3016AF9AD13FE253B34A828 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02D1A47E4EFB130A986D87DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LoomTable;
+			};
+			name = Debug;
+		};
+		35778811E5384B073604E343 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LoomTable/Resources/LoomTable.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = LoomTable/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.app;
+				PRODUCT_NAME = LoomTable;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5F34C3C9EC2B15A1BE6331A7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LoomTableWidgets/Resources/LoomTableWidgets.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = LoomTableWidgets/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.app.widgets;
+				PRODUCT_NAME = LoomTableWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		83DE8CDEE009846A4780A194 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9926EC8FEBEB8EEA615294AC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_LANGUAGE = "zh-Hans";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		D9FD5944A0CDC4F2D1D6FD59 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LoomTable.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LoomTable";
+			};
+			name = Release;
+		};
+		E94EC607EA168E7EECCD30DE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = LoomTableWidgets/Resources/LoomTableWidgets.entitlements;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = LoomTableWidgets/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.app.widgets;
+				PRODUCT_NAME = LoomTableWidgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F130535C5ABEA86F0DF3DEC4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = LoomTable;
+			};
+			name = Release;
+		};
+		F26F6DB431A7202F0122920E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/LoomTable.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LoomTable";
+			};
+			name = Debug;
+		};
+		F7F0E10F638D257A150A99B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = LoomTable/Resources/LoomTable.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = LoomTable/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.loomtable.atlas.app;
+				PRODUCT_NAME = LoomTable;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		165E56F89BB14660663583E9 /* Build configuration list for PBXNativeTarget "LoomTableWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5F34C3C9EC2B15A1BE6331A7 /* Debug */,
+				E94EC607EA168E7EECCD30DE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		23558EF60BF9FF353865874E /* Build configuration list for PBXProject "LoomTable" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9926EC8FEBEB8EEA615294AC /* Debug */,
+				83DE8CDEE009846A4780A194 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		40C1DC10B1C69B5A49F2F0C7 /* Build configuration list for PBXNativeTarget "LoomTable" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7F0E10F638D257A150A99B9 /* Debug */,
+				35778811E5384B073604E343 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		502B93EC8670435167AB46CC /* Build configuration list for PBXNativeTarget "LoomTableTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F26F6DB431A7202F0122920E /* Debug */,
+				D9FD5944A0CDC4F2D1D6FD59 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E2B13456ACBC4BD13FC1D7C6 /* Build configuration list for PBXNativeTarget "LoomTableUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02D1A47E4EFB130A986D87DF /* Debug */,
+				F130535C5ABEA86F0DF3DEC4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3714EC78BA570D72D4026511 /* Project object */;
+}

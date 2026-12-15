@@ -1,0 +1,102 @@
+name: LoomTable
+options:
+  bundleIdPrefix: com.loomtable.atlas
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16.0"
+  defaultConfig: Debug
+  groupSortPosition: top
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEVELOPMENT_LANGUAGE: zh-Hans
+
+targets:
+  LoomTable:
+    type: application
+    platform: iOS
+    sources:
+      - path: LoomTable
+      - path: LoomTableShared
+    dependencies:
+      - target: LoomTableWidgets
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.loomtable.atlas.app
+        PRODUCT_NAME: LoomTable
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: LoomTable/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LoomTable/Resources/LoomTable.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD: NO
+
+  LoomTableWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: LoomTableWidgets
+      - path: LoomTableShared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.loomtable.atlas.app.widgets
+        PRODUCT_NAME: LoomTableWidgets
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: LoomTableWidgets/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: LoomTableWidgets/Resources/LoomTableWidgets.entitlements
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
+
+  LoomTableTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: LoomTableTests
+    dependencies:
+      - target: LoomTable
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.loomtable.atlas.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/LoomTable.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/LoomTable"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+
+  LoomTableUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: LoomTableUITests
+    dependencies:
+      - target: LoomTable
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.loomtable.atlas.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: LoomTable
+
+schemes:
+  LoomTable:
+    build:
+      targets:
+        LoomTable: all
+        LoomTableWidgets: all
+        LoomTableTests: [test]
+        LoomTableUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - LoomTableTests
+        - LoomTableUITests
+    profile:
+      config: Release
+    archive:
+      config: Release
